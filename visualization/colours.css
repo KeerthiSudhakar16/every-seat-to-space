@@ -1,0 +1,30 @@
+/* colours.css - Colours used in the visualization. */
+:root {
+  /* page */
+  --background:   #e0e6f1;
+  --panel:        #fbfaf5;   /* menus, buttons and hover boxes */
+  --container:    #fdfcf9;   /* the box around each chart */
+  --container-border: #e4e0d6;
+  --text:         #191919;
+  --text-soft:    #5c5c5c;   /* axis numbers, hints, footer */
+  --lines:        #e4e0d6;   /* grid lines */
+  --borders:      #b8b3a7;   /* menus and buttons */
+
+  /* traveller types: chosen for good contrast */
+  --state:        #257de0;
+  --private:      #00b894;
+  --tourists:     #f47230;
+  --unselected:   #dfdbd0;   /* bars and circles behind a selection */
+
+  /* heatmaps: light to dark means few to many seats */
+  --heat-0:       #ebe7dd;   /* no seats */
+  --heat-1:       #f3d3df;   /* 1 to 9 seats */
+  --heat-2:       #dd94b3;   /* 10 to 49 */
+  --heat-3:       #ac4577;   /* 50 to 199 */
+  --heat-4:       #5f1a3d;   /* 200 or more */
+  --heat-text-light-cells: #191919;
+  --heat-text-dark-cells:  #ffffff;
+
+  /* age and gender circles */
+  --bubble:       #6f6657;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every seat to space</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Every seat to space</h1>
+    <p id="summary" aria-live="polite"></p>
+    <p id="prompt">Hover for details. Click chart elements or labels to filter.</p>
+  </div>
+  <form id="filters">
+    <label>Flown by <select id="f-op"></select></label>
+    <label>Vehicle <select id="f-veh"></select></label>
+    <label>Citizenship <select id="f-country"></select></label>
+    <button type="button" id="reset">Reset all</button>
+  </form>
+</header>
+<main>
+  <section class="seats">
+    <div class="head">
+      <h2>Seats flown per year</h2>
+      <div id="legend" role="group" aria-label="Filter by traveller type"></div>
+      <span class="hint">Click a year, or drag across several, to filter</span>
+    </div>
+    <div id="seats" class="chart"></div>
+  </section>
+  <section>
+    <div class="head">
+      <h2>Operators and destinations by citizenship</h2>
+      <span id="heatkey" class="hint"></span>
+    </div>
+    <div id="heatmaps" class="chart"></div>
+  </section>
+  <section class="who">
+    <div class="head">
+      <h2>Age at launch and gender</h2>
+      <span id="bubblekey" class="hint"></span>
+    </div>
+    <div id="bubbles" class="chart"></div>
+    <div id="people" hidden></div>
+  </section>
+</main>
+<footer>A seat is one person on one flight above 80 km</footer>
+<div id="tip" hidden></div>
+<!--SCRIPTS-->
+</body>
+</html>

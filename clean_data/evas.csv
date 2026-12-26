@@ -1,0 +1,1056 @@
+eva_name,person_id,name,country,date,eva_hours,from_spacecraft
+VKH2 EVA-1,AS-00020,"Leonov, Aleksei Arkhipovich",Russia / USSR,1965-03-18,0.38333333333333336,Voskhod-2
+GT-4 EVA-1,AS-00023,"White, Edward Higgins, II",United States,1965-06-03,0.7666666666666667,Gemini IV
+GT-4 EVA-1,AS-00022,"McDivitt, James Alton",United States,1965-06-03,0.7666666666666667,Gemini IV
+GT-9 EVA-1,AS-00032,"Cernan, Eugene Andrew 'Gene'",United States,1966-06-05,2.1333333333333333,Gemini IX-A
+GT-9 EVA-1,AS-00029,"Stafford, Thomas Patten",United States,1966-06-05,2.1333333333333333,Gemini IX-A
+GTA-10 EVA-1,AS-00033,"Collins, Michael",United States,1966-07-19,0.8166666666666667,Gemini X
+GTA-10 EVA-1,AS-00021,"Young, John Watts",United States,1966-07-19,0.8166666666666667,Gemini X
+GTA-10 EVA-2,AS-00033,"Collins, Michael",United States,1966-07-20,0.6666666666666666,Gemini X
+GTA-10 EVA-2,AS-00021,"Young, John Watts",United States,1966-07-20,0.6666666666666666,Gemini X
+GTA-10 ED,AS-00033,"Collins, Michael",United States,1966-07-21,0.05,Gemini X
+GTA-10 ED,AS-00021,"Young, John Watts",United States,1966-07-21,0.05,Gemini X
+GTA-11 EVA-1,AS-00034,"Gordon, Richard Francis, Jr",United States,1966-09-13,0.7166666666666667,Gemini XI/GATV
+GTA-11 EVA-1,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1966-09-13,0.7166666666666667,Gemini XI/GATV
+GTA-11 ED,AS-00034,"Gordon, Richard Francis, Jr",United States,1966-09-13,0.05,Gemini XI/GATV
+GTA-11 ED,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1966-09-13,0.05,Gemini XI/GATV
+GTA-11 EVA-2,AS-00034,"Gordon, Richard Francis, Jr",United States,1966-09-14,2.1666666666666665,Gemini XI/GATV
+GTA-11 EVA-2,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1966-09-14,2.1666666666666665,Gemini XI/GATV
+GTA-12 EVA-1,AS-00036,"Aldrin, Edwin 'Buzz' Eugene, Jr",United States,1966-11-12,2.533333333333333,Gemini XII/GATV
+GTA-12 EVA-1,AS-00028,"Lovell, James Arthur, Jr",United States,1966-11-12,2.533333333333333,Gemini XII/GATV
+GTA-12 EVA-2,AS-00036,"Aldrin, Edwin 'Buzz' Eugene, Jr",United States,1966-11-13,2.1333333333333333,Gemini XII/GATV
+GTA-12 EVA-2,AS-00028,"Lovell, James Arthur, Jr",United States,1966-11-13,2.1333333333333333,Gemini XII/GATV
+GTA-12 EVA-3,AS-00036,"Aldrin, Edwin 'Buzz' Eugene, Jr",United States,1966-11-14,0.95,Gemini XII
+GTA-12 EVA-3,AS-00028,"Lovell, James Arthur, Jr",United States,1966-11-14,0.95,Gemini XII
+Soyuz-5 EVA-1,AS-00045,"Yeliseev, Aleksei Stanislavovich",Russia / USSR,1969-01-16,0.8666666666666667,Soyuz-5/Soyuz-4
+Soyuz-5 EVA-1,AS-00046,"Khrunov, Yevgeniy Vasil'evich",Russia / USSR,1969-01-16,0.8666666666666667,Soyuz-5/Soyuz-4
+Apollo 9 EVA-1,AS-00047,"Schweickart, Russell Louis 'Rusty'",United States,1969-03-06,1.1166666666666667,LM 3/CSM 104
+Apollo 9 EVA-1,AS-00022,"McDivitt, James Alton",United States,1969-03-06,1.1166666666666667,LM 3/CSM 104
+Apollo 9 EVA-2,AS-00031,"Scott, David Randolph",United States,1969-03-06,1.0,CSM 104/LM 3
+Apollo 11 LEVA-1,AS-00030,"Armstrong, Neil Alden",United States,1969-07-21,2.6,LM 5
+Apollo 11 LEVA-1,AS-00036,"Aldrin, Edwin 'Buzz' Eugene, Jr",United States,1969-07-21,2.6,LM 5
+Apollo 11 ED,AS-00030,"Armstrong, Neil Alden",United States,1969-07-21,0.08333333333333333,LM 5
+Apollo 11 ED,AS-00036,"Aldrin, Edwin 'Buzz' Eugene, Jr",United States,1969-07-21,0.08333333333333333,LM 5
+Apollo 12 LEVA-1,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1969-11-19,3.9833333333333334,LM 6
+Apollo 12 LEVA-1,AS-00053,"Bean, Alan Lavern",United States,1969-11-19,3.9833333333333334,LM 6
+Apollo 12 LEVA-2,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1969-11-20,3.9,LM 6
+Apollo 12 LEVA-2,AS-00053,"Bean, Alan Lavern",United States,1969-11-20,3.9,LM 6
+Apollo 12 ED,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1969-11-20,0.06666666666666667,LM 6
+Apollo 12 ED,AS-00053,"Bean, Alan Lavern",United States,1969-11-20,0.06666666666666667,LM 6
+Apollo 14 LEVA-1,AS-00002,"Shepard, Alan Bartlett, Jr",United States,1971-02-05,4.783333333333333,LM 8
+Apollo 14 LEVA-1,AS-00058,"Mitchell, Edgar Dean",United States,1971-02-05,4.783333333333333,LM 8
+Apollo 14 LEVA-2,AS-00002,"Shepard, Alan Bartlett, Jr",United States,1971-02-06,4.566666666666666,LM 8
+Apollo 14 LEVA-2,AS-00058,"Mitchell, Edgar Dean",United States,1971-02-06,4.566666666666666,LM 8
+Apollo 14 ED,AS-00002,"Shepard, Alan Bartlett, Jr",United States,1971-02-06,0.13333333333333333,LM 8
+Apollo 14 ED,AS-00058,"Mitchell, Edgar Dean",United States,1971-02-06,0.13333333333333333,LM 8
+Soyuz-11,AS-00060,"Dobrovol'skiy, Georgiy Timofeevich",Ukraine,1971-06-29,0.0,Soyuz-11
+Soyuz-11,AS-00051,"Volkov, Vladislav Nikolaevich 'Vadim'",Russia / USSR,1971-06-29,0.0,Soyuz-11
+Soyuz-11,AS-00061,"Patsaev, Viktor Ivanovich",Russia / USSR,1971-06-29,0.0,Soyuz-11
+Apollo 15 SEVA,AS-00031,"Scott, David Randolph",United States,1971-07-31,0.55,LM 10
+Apollo 15 SEVA,AS-00063,"Irwin, James Benson",United States,1971-07-31,0.55,LM 10
+Apollo 15 LEVA-1,AS-00031,"Scott, David Randolph",United States,1971-07-31,6.516666666666667,LM 10
+Apollo 15 LEVA-1,AS-00063,"Irwin, James Benson",United States,1971-07-31,6.516666666666667,LM 10
+Apollo 15 LEVA-2,AS-00031,"Scott, David Randolph",United States,1971-08-01,7.166666666666667,LM 10
+Apollo 15 LEVA-2,AS-00063,"Irwin, James Benson",United States,1971-08-01,7.166666666666667,LM 10
+Apollo 15 LEVA-3,AS-00031,"Scott, David Randolph",United States,1971-08-02,4.8,LM 10
+Apollo 15 LEVA-3,AS-00063,"Irwin, James Benson",United States,1971-08-02,4.8,LM 10
+Apollo 15 ED,AS-00031,"Scott, David Randolph",United States,1971-08-02,0.2,LM 10
+Apollo 15 ED,AS-00063,"Irwin, James Benson",United States,1971-08-02,0.2,LM 10
+Apollo 15 EVA,AS-00062,"Worden, Alfred Merrill",United States,1971-08-05,0.45,CSM 112
+Apollo 15 EVA,AS-00031,"Scott, David Randolph",United States,1971-08-05,0.45,CSM 112
+Apollo 15 EVA,AS-00063,"Irwin, James Benson",United States,1971-08-05,0.45,CSM 112
+Apollo 16 LEVA-1,AS-00021,"Young, John Watts",United States,1972-04-21,7.166666666666667,LM 11
+Apollo 16 LEVA-1,AS-00065,"Duke, Charles Moss, Jr",United States,1972-04-21,7.166666666666667,LM 11
+Apollo 16 LEVA-2,AS-00021,"Young, John Watts",United States,1972-04-22,7.366666666666666,LM 11
+Apollo 16 LEVA-2,AS-00065,"Duke, Charles Moss, Jr",United States,1972-04-22,7.366666666666666,LM 11
+Apollo 16 LEVA-3,AS-00021,"Young, John Watts",United States,1972-04-23,5.633333333333333,LM 11
+Apollo 16 LEVA-3,AS-00065,"Duke, Charles Moss, Jr",United States,1972-04-23,5.633333333333333,LM 11
+Apollo 16 ED,AS-00021,"Young, John Watts",United States,1972-04-23,0.05,LM 11
+Apollo 16 ED,AS-00065,"Duke, Charles Moss, Jr",United States,1972-04-23,0.05,LM 11
+Apollo 16 EVA,AS-00064,"Mattingly, Thomas *Kenneth 'T.K.', II",United States,1972-04-25,1.15,CSM 113
+Apollo 16 EVA,AS-00021,"Young, John Watts",United States,1972-04-25,1.15,CSM 113
+Apollo 16 EVA,AS-00065,"Duke, Charles Moss, Jr",United States,1972-04-25,1.15,CSM 113
+Apollo 17 LEVA-1,AS-00032,"Cernan, Eugene Andrew 'Gene'",United States,1972-12-11,7.166666666666667,LM 12
+Apollo 17 LEVA-1,AS-00067,"Schmitt, Harrison Hagan 'Jack'",United States,1972-12-11,7.166666666666667,LM 12
+Apollo 17 LEVA-2,AS-00032,"Cernan, Eugene Andrew 'Gene'",United States,1972-12-12,7.6,LM 12
+Apollo 17 LEVA-2,AS-00067,"Schmitt, Harrison Hagan 'Jack'",United States,1972-12-12,7.6,LM 12
+Apollo 17 LEVA-3,AS-00032,"Cernan, Eugene Andrew 'Gene'",United States,1972-12-13,7.233333333333333,LM 12
+Apollo 17 LEVA-3,AS-00067,"Schmitt, Harrison Hagan 'Jack'",United States,1972-12-13,7.233333333333333,LM 12
+Apollo 17 ED-1,AS-00032,"Cernan, Eugene Andrew 'Gene'",United States,1972-12-14,0.1,LM 12
+Apollo 17 ED-1,AS-00067,"Schmitt, Harrison Hagan 'Jack'",United States,1972-12-14,0.1,LM 12
+Apollo 17 ED-2,AS-00032,"Cernan, Eugene Andrew 'Gene'",United States,1972-12-14,0.05,LM 12
+Apollo 17 ED-2,AS-00067,"Schmitt, Harrison Hagan 'Jack'",United States,1972-12-14,0.05,LM 12
+Apollo 17 EVA,AS-00066,"Evans, Ronald Ellwin",United States,1972-12-17,0.9333333333333333,CSM 114
+Apollo 17 EVA,AS-00032,"Cernan, Eugene Andrew 'Gene'",United States,1972-12-17,0.9333333333333333,CSM 114
+Apollo 17 EVA,AS-00067,"Schmitt, Harrison Hagan 'Jack'",United States,1972-12-17,0.9333333333333333,CSM 114
+SL-2 SEVA,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1973-05-25,0.5166666666666667,CSM 116
+SL-2 SEVA,AS-00068,"Kerwin, Joseph Peter",United States,1973-05-25,0.5166666666666667,CSM 116
+SL-2 SEVA,AS-00069,"Weitz, Paul Joseph",United States,1973-05-25,0.5166666666666667,CSM 116
+SL-2 DP,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1973-05-26,0.25,CSM 116
+SL-2 DP,AS-00068,"Kerwin, Joseph Peter",United States,1973-05-26,0.25,CSM 116
+SL-2 DP,AS-00069,"Weitz, Paul Joseph",United States,1973-05-26,0.25,CSM 116
+SL-2 EVA-1,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1973-06-07,3.5,SL-1 Skylab AL
+SL-2 EVA-1,AS-00068,"Kerwin, Joseph Peter",United States,1973-06-07,3.5,SL-1 Skylab AL
+SL-2 EVA-2,AS-00069,"Weitz, Paul Joseph",United States,1973-06-19,1.7166666666666668,SL-1 Skylab AL
+SL-2 EVA-2,AS-00025,"Conrad, Charles 'Pete' Jr",United States,1973-06-19,1.7166666666666668,SL-1 Skylab AL
+SL-3 EVA-1,AS-00070,"Garriott, Owen Kay, Jr",United States,1973-08-06,6.616666666666667,SL-1 Skylab AL
+SL-3 EVA-1,AS-00071,"Lousma, Jack Robert",United States,1973-08-06,6.616666666666667,SL-1 Skylab AL
+SL-3 EVA-2,AS-00070,"Garriott, Owen Kay, Jr",United States,1973-08-24,4.616666666666667,SL-1 Skylab AL
+SL-3 EVA-2,AS-00071,"Lousma, Jack Robert",United States,1973-08-24,4.616666666666667,SL-1 Skylab AL
+SL-3 EVA-3,AS-00070,"Garriott, Owen Kay, Jr",United States,1973-09-22,2.75,SL-1 Skylab AL
+SL-3 EVA-3,AS-00053,"Bean, Alan Lavern",United States,1973-09-22,2.75,SL-1 Skylab AL
+SL-4 EVA-1,AS-00075,"Gibson, Edward George",United States,1973-11-22,6.583333333333333,SL-1 Skylab AL
+SL-4 EVA-1,AS-00076,"Pogue, William Reid",United States,1973-11-22,6.583333333333333,SL-1 Skylab AL
+SL-4 EVA-2,AS-00076,"Pogue, William Reid",United States,1973-12-25,7.0,SL-1 Skylab AL
+SL-4 EVA-2,AS-00074,"Carr, Gerald Paul",United States,1973-12-25,7.0,SL-1 Skylab AL
+SL-4 EVA-3,AS-00075,"Gibson, Edward George",United States,1973-12-29,3.5666666666666664,SL-1 Skylab AL
+SL-4 EVA-3,AS-00074,"Carr, Gerald Paul",United States,1973-12-29,3.5666666666666664,SL-1 Skylab AL
+SL-4 EVA-4,AS-00075,"Gibson, Edward George",United States,1974-02-03,5.4,SL-1 Skylab AL
+SL-4 EVA-4,AS-00074,"Carr, Gerald Paul",United States,1974-02-03,5.4,SL-1 Skylab AL
+DOS-5 EO-1 EVA-1,AS-00083,"Grechko, Georgiy Mikhailovich",Russia / USSR,1977-12-19,1.4666666666666668,Salyut-6
+DOS-5 EO-1 EVA-1,AS-00093,"Romanenko, Yuriy Viktorovich",Russia / USSR,1977-12-19,1.4666666666666668,Salyut-6
+DOS-5 EO-2 EVA-1,AS-00096,"Ivanchenkov, Aleksandr Sergeevich",Russia / USSR,1978-07-29,2.3833333333333333,Salyut-6
+DOS-5 EO-2 EVA-1,AS-00091,"Kovalyonok, Vladimir Vasilevich",Russia / USSR,1978-07-29,2.3333333333333335,Salyut-6
+DOS-5 EO-3 EVA-1,AS-00092,"Ryumin, Valeriy Viktorovich",Russia / USSR,1979-08-15,1.3833333333333333,Salyut-6
+DOS-5 EO-3 EVA-1,AS-00099,"Lyakhov, Vladimir Afanas'evich",Russia / USSR,1979-08-15,1.3833333333333333,Salyut-6
+DOS-6 EO-1 EVA-1,AS-00078,"Lebedev, Valentin Vitalevich",Russia / USSR,1982-07-30,2.55,Salyut-7
+DOS-6 EO-1 EVA-1,AS-00114,"Berezovoy, Anatoliy Nikolaevich",Russia / USSR,1982-07-30,2.55,Salyut-7
+STS-6 EVA-1,AS-00123,"Musgrave, Franklin *Story",United States,1983-04-07,4.166666666666667,Challenger
+STS-6 EVA-2,AS-00124,"Peterson, Donald Herod",United States,1983-04-07,4.166666666666667,Challenger
+DOS-6 EO-2 EVA-1,AS-00099,"Lyakhov, Vladimir Afanas'evich",Russia / USSR,1983-11-01,2.8,Salyut-7
+DOS-6 EO-2 EVA-1,AS-00130,"Aleksandrov, Aleksandr Pavlovich",Russia / USSR,1983-11-01,2.8,Salyut-7
+DOS-6 EO-2 EVA-2,AS-00099,"Lyakhov, Vladimir Afanas'evich",Russia / USSR,1983-11-03,2.9166666666666665,Salyut-7
+DOS-6 EO-2 EVA-2,AS-00130,"Aleksandrov, Aleksandr Pavlovich",Russia / USSR,1983-11-03,2.9166666666666665,Salyut-7
+STS 41-B EVA-1,AS-00142,"McCandless, Bruce, II",United States,1984-02-07,4.733333333333333,Challenger
+STS 41-B EVA-1,AS-00141,"Stewart, Robert Lee",United States,1984-02-07,4.733333333333333,Challenger
+STS 41-B EVA-2,AS-00142,"McCandless, Bruce, II",United States,1984-02-09,6.283333333333333,Challenger
+STS 41-B EVA-2,AS-00141,"Stewart, Robert Lee",United States,1984-02-09,6.283333333333333,Challenger
+STS 41-C EVA-1,AS-00149,"Nelson, George Driver 'Pinky'",United States,1984-04-08,2.85,Challenger
+STS 41-C EVA-1,AS-00148,"Van Hoften, James Douglas Adrianus 'Ox'",United States,1984-04-08,2.85,Challenger
+STS 41-C EVA-2,AS-00149,"Nelson, George Driver 'Pinky'",United States,1984-04-11,7.283333333333333,Challenger
+STS 41-C EVA-2,AS-00148,"Van Hoften, James Douglas Adrianus 'Ox'",United States,1984-04-11,7.283333333333333,Challenger
+DOS-6 EO-3 EVA-1,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1984-04-23,4.233333333333333,Salyut-7
+DOS-6 EO-3 EVA-1,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1984-04-23,4.233333333333333,Salyut-7
+DOS-6 EO-3 EVA-2,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1984-04-26,5.0,Salyut-7
+DOS-6 EO-3 EVA-2,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1984-04-26,5.0,Salyut-7
+DOS-6 EO-3 EVA-3,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1984-04-29,2.75,Salyut-7
+DOS-6 EO-3 EVA-3,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1984-04-29,2.75,Salyut-7
+DOS-6 EO-3 EVA-4,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1984-05-03,2.75,Salyut-7
+DOS-6 EO-3 EVA-4,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1984-05-03,2.75,Salyut-7
+DOS-6 EO-3 EVA-5,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1984-05-18,3.066666666666667,Salyut-7
+DOS-6 EO-3 EVA-5,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1984-05-18,3.066666666666667,Salyut-7
+DOS-6 EP-4 EVA-1,AS-00094,"Dzhanibekov, Vladimir Aleksandrovich",Russia / USSR,1984-07-25,3.5666666666666664,Salyut-7
+DOS-6 EP-4 EVA-1,AS-00118,"Savitskaya, Svetlana Evgen'evna",Russia / USSR,1984-07-25,3.5666666666666664,Salyut-7
+DOS-6 EO-3 EVA-6,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1984-08-08,5.0,Salyut-7
+DOS-6 EO-3 EVA-6,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1984-08-08,5.0,Salyut-7
+STS 41-G EVA-1,AS-00158,"Leestma, David Cornell",United States,1984-10-11,3.55,Challenger
+STS 41-G EVA-1,AS-00157,"Sullivan, Kathryn Dwyer",United States,1984-10-11,3.55,Challenger
+STS 51-A EVA-1,AS-00120,"Allen, Joseph Percival, IV",United States,1984-11-12,6.216666666666667,Discovery
+STS 51-A EVA-1,AS-00133,"Gardner, Dale Allen",United States,1984-11-12,6.216666666666667,Discovery
+STS 51-A EVA-2,AS-00120,"Allen, Joseph Percival, IV",United States,1984-11-14,6.016666666666667,Discovery
+STS 51-A EVA-2,AS-00133,"Gardner, Dale Allen",United States,1984-11-14,6.016666666666667,Discovery
+STS 51-D EVA-1,AS-00170,"Hoffman, Jeffrey Alan",United States,1985-04-16,3.15,Discovery
+STS 51-D EVA-1,AS-00169,"Griggs, Stanley *David",United States,1985-04-16,3.15,Discovery
+DOS-6 EO-4 EVA-1,AS-00094,"Dzhanibekov, Vladimir Aleksandrovich",Russia / USSR,1985-08-02,5.0,Salyut-7
+DOS-6 EO-4 EVA-1,AS-00108,"Savinykh, Viktor Petrovich",Russia / USSR,1985-08-02,5.0,Salyut-7
+STS 51-I EVA-1,AS-00148,"Van Hoften, James Douglas Adrianus 'Ox'",United States,1985-08-31,7.133333333333334,Discovery
+STS 51-I EVA-1,AS-00188,"Fisher, William Frederick",United States,1985-08-31,7.133333333333334,Discovery
+STS 51-I EVA-2,AS-00148,"Van Hoften, James Douglas Adrianus 'Ox'",United States,1985-09-01,4.666666666666667,Discovery
+STS 51-I EVA-2,AS-00188,"Fisher, William Frederick",United States,1985-09-01,4.666666666666667,Discovery
+STS 61-B EVA-1,AS-00199,"Ross, Jerry Lynn",United States,1985-11-29,5.566666666666666,Atlantis
+STS 61-B EVA-1,AS-00201,"Spring, Sherwood Clark",United States,1985-11-29,5.566666666666666,Atlantis
+STS 61-B EVA-2,AS-00199,"Ross, Jerry Lynn",United States,1985-12-01,6.766666666666667,Atlantis
+STS 61-B EVA-2,AS-00201,"Spring, Sherwood Clark",United States,1985-12-01,6.766666666666667,Atlantis
+DOS-6 EO-5 EVA-1,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1986-05-28,3.8166666666666664,Salyut-7
+DOS-6 EO-5 EVA-1,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1986-05-28,3.8166666666666664,Salyut-7
+DOS-6 EO-5 EVA-2,AS-00106,"Kizim, Leonid Denisovich",Russia / USSR,1986-05-31,5.0,Salyut-7
+DOS-6 EO-5 EVA-2,AS-00143,"Solov'yov, Vladimir Alekseevich",Russia / USSR,1986-05-31,5.0,Salyut-7
+DOS-7 EO-2 EVA-1,AS-00093,"Romanenko, Yuriy Viktorovich",Russia / USSR,1987-04-11,3.6666666666666665,Mir
+DOS-7 EO-2 EVA-1,AS-00207,"Laveykin, Aleksandr Ivanovich",Russia / USSR,1987-04-11,3.6666666666666665,Mir
+DOS-7 EO-2 EVA-2,AS-00093,"Romanenko, Yuriy Viktorovich",Russia / USSR,1987-06-12,1.8666666666666667,Mir
+DOS-7 EO-2 EVA-2,AS-00207,"Laveykin, Aleksandr Ivanovich",Russia / USSR,1987-06-12,1.8666666666666667,Mir
+DOS-7 EO-2 EVA-3,AS-00093,"Romanenko, Yuriy Viktorovich",Russia / USSR,1987-06-16,3.2333333333333334,Mir
+DOS-7 EO-2 EVA-3,AS-00207,"Laveykin, Aleksandr Ivanovich",Russia / USSR,1987-06-16,3.2333333333333334,Mir
+DOS-7 EO-3 EVA-1,AS-00125,"Titov, Vladimir Georgevich",Russia / USSR,1988-02-26,4.416666666666667,Mir
+DOS-7 EO-3 EVA-1,AS-00210,"Manarov, Musa Khiramanovich",Russia / USSR,1988-02-26,4.416666666666667,Mir
+DOS-7 EO-3 EVA-2,AS-00125,"Titov, Vladimir Georgevich",Russia / USSR,1988-06-30,5.166666666666667,Mir
+DOS-7 EO-3 EVA-2,AS-00210,"Manarov, Musa Khiramanovich",Russia / USSR,1988-06-30,5.166666666666667,Mir
+DOS-7 EO-3 EVA-3,AS-00125,"Titov, Vladimir Georgevich",Russia / USSR,1988-10-20,4.183333333333334,Mir
+DOS-7 EO-3 EVA-3,AS-00210,"Manarov, Musa Khiramanovich",Russia / USSR,1988-10-20,4.183333333333334,Mir
+DOS-7 EO-4 EVA-1,AS-00190,"Volkov, Aleksandr Aleksandrovich",Russia / USSR,1988-12-09,5.983333333333333,Mir
+DOS-7 EO-4 EVA-1,AS-00115,"Chretien, Jean-Loup Jacques Marie",France,1988-12-09,5.983333333333333,Mir
+DOS-7 EO-5 EVA-1,AS-00208,"Viktorenko, Aleksandr Stepanovich",Russia / USSR,1990-01-08,2.9333333333333336,Mir
+DOS-7 EO-5 EVA-1,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1990-01-08,2.9333333333333336,Mir
+DOS-7 EO-5 EVA-2,AS-00208,"Viktorenko, Aleksandr Stepanovich",Russia / USSR,1990-01-11,2.9,Mir
+DOS-7 EO-5 EVA-2,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1990-01-11,2.9,Mir
+DOS-7 EO-5 EVA-3,AS-00208,"Viktorenko, Aleksandr Stepanovich",Russia / USSR,1990-01-26,3.033333333333333,Kvant-2/Mir
+DOS-7 EO-5 EVA-3,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1990-01-26,3.033333333333333,Kvant-2/Mir
+DOS-7 EO-5 EVA-4,AS-00208,"Viktorenko, Aleksandr Stepanovich",Russia / USSR,1990-02-01,4.983333333333333,Kvant-2/Mir
+DOS-7 EO-5 EVA-4,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1990-02-01,4.983333333333333,Kvant-2/Mir
+DOS-7 EO-5 EVA-5,AS-00208,"Viktorenko, Aleksandr Stepanovich",Russia / USSR,1990-02-05,3.75,Kvant-2/Mir
+DOS-7 EO-5 EVA-5,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1990-02-05,3.75,Kvant-2/Mir
+DOS-7 EO-6 EVA-1,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1990-07-17,7.266666666666667,Kvant-2/Mir
+DOS-7 EO-6 EVA-1,AS-00233,"Balandin, Aleksandr Nikolaevich",Russia / USSR,1990-07-17,7.266666666666667,Kvant-2/Mir
+DOS-7 EO-6 EVA-2,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1990-07-26,3.5166666666666666,Kvant-2/Mir
+DOS-7 EO-6 EVA-2,AS-00233,"Balandin, Aleksandr Nikolaevich",Russia / USSR,1990-07-26,3.5166666666666666,Kvant-2/Mir
+DOS-7 EO-7 EVA-1,AS-00236,"Manakov, Gennadiy Mikhailovich",Russia / USSR,1990-10-29,2.75,Kvant-2/Mir
+DOS-7 EO-7 EVA-1,AS-00107,"Strekalov, Gennadiy Mikhailovich",Russia / USSR,1990-10-29,2.75,Kvant-2/Mir
+DOS-7 EO-8 EVA-1,AS-00245,"Afanas'ev, Viktor Mikhailovich",Russia / USSR,1991-01-07,5.3,Kvant-2/Mir
+DOS-7 EO-8 EVA-1,AS-00210,"Manarov, Musa Khiramanovich",Russia / USSR,1991-01-07,5.3,Kvant-2/Mir
+DOS-7 EO-8 EVA-2,AS-00245,"Afanas'ev, Viktor Mikhailovich",Russia / USSR,1991-01-23,5.55,Kvant-2/Mir
+DOS-7 EO-8 EVA-2,AS-00210,"Manarov, Musa Khiramanovich",Russia / USSR,1991-01-23,5.55,Kvant-2/Mir
+DOS-7 EO-8 EVA-3,AS-00245,"Afanas'ev, Viktor Mikhailovich",Russia / USSR,1991-01-26,6.316666666666666,Kvant-2/Mir
+DOS-7 EO-8 EVA-3,AS-00210,"Manarov, Musa Khiramanovich",Russia / USSR,1991-01-26,6.316666666666666,Kvant-2/Mir
+STS-37 EVA-1,AS-00199,"Ross, Jerry Lynn",United States,1991-04-07,4.633333333333333,Atlantis
+STS-37 EVA-1,AS-00249,"Apt, Jerome 'Jay', III",United States,1991-04-07,4.633333333333333,Atlantis
+STS-37 EVA-2,AS-00199,"Ross, Jerry Lynn",United States,1991-04-08,6.166666666666667,Atlantis
+STS-37 EVA-2,AS-00249,"Apt, Jerome 'Jay', III",United States,1991-04-08,6.166666666666667,Atlantis
+DOS-7 EO-8 EVA-4,AS-00245,"Afanas'ev, Viktor Mikhailovich",Russia / USSR,1991-04-25,3.5666666666666664,Kvant-2/Mir
+DOS-7 EO-8 EVA-4,AS-00210,"Manarov, Musa Khiramanovich",Russia / USSR,1991-04-25,3.5666666666666664,Kvant-2/Mir
+DOS-7 EO-9 EVA-1,AS-00255,"Artsebarskiy, Anatoliy Pavlovich",Ukraine,1991-06-24,4.966666666666667,Kvant-2/Mir
+DOS-7 EO-9 EVA-1,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,1991-06-24,4.966666666666667,Kvant-2/Mir
+DOS-7 EO-9 EVA-2,AS-00255,"Artsebarskiy, Anatoliy Pavlovich",Ukraine,1991-06-28,3.4,Kvant-2/Mir
+DOS-7 EO-9 EVA-2,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,1991-06-28,3.4,Kvant-2/Mir
+DOS-7 EO-9 EVA-3,AS-00255,"Artsebarskiy, Anatoliy Pavlovich",Ukraine,1991-07-15,5.933333333333334,Kvant-2/Mir
+DOS-7 EO-9 EVA-3,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,1991-07-15,5.933333333333334,Kvant-2/Mir
+DOS-7 EO-9 EVA-4,AS-00255,"Artsebarskiy, Anatoliy Pavlovich",Ukraine,1991-07-19,5.45,Kvant-2/Mir
+DOS-7 EO-9 EVA-4,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,1991-07-19,5.45,Kvant-2/Mir
+DOS-7 EO-9 EVA-5,AS-00255,"Artsebarskiy, Anatoliy Pavlovich",Ukraine,1991-07-23,5.7,Kvant-2/Mir
+DOS-7 EO-9 EVA-5,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,1991-07-23,5.7,Kvant-2/Mir
+DOS-7 EO-9 EVA-6,AS-00255,"Artsebarskiy, Anatoliy Pavlovich",Ukraine,1991-07-27,6.816666666666666,Kvant-2/Mir
+DOS-7 EO-9 EVA-6,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,1991-07-27,6.816666666666666,Kvant-2/Mir
+DOS-7 EO-10 EVA-1,AS-00190,"Volkov, Aleksandr Aleksandrovich",Russia / USSR,1992-02-20,4.183333333333334,Kvant-2/Mir
+DOS-7 EO-10 EVA-1,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,1992-02-20,4.183333333333334,Kvant-2/Mir
+STS-49 EVA-1,AS-00235,"Thuot, Pierre Joseph",United States,1992-05-10,3.8333333333333335,Endeavour
+STS-49 EVA-1,AS-00254,"Hieb, Richard James",United States,1992-05-10,3.8333333333333335,Endeavour
+STS-49 EVA-2,AS-00235,"Thuot, Pierre Joseph",United States,1992-05-11,5.616666666666667,Endeavour
+STS-49 EVA-2,AS-00254,"Hieb, Richard James",United States,1992-05-11,5.616666666666667,Endeavour
+STS-49 EVA-3,AS-00235,"Thuot, Pierre Joseph",United States,1992-05-13,8.533333333333333,Endeavour
+STS-49 EVA-3,AS-00254,"Hieb, Richard James",United States,1992-05-13,8.533333333333333,Endeavour
+STS-49 EVA-3,AS-00239,"Akers, Thomas Dale",United States,1992-05-13,8.533333333333333,Endeavour
+STS-49 EVA-4,AS-00229,"Thornton (Cordell), Kathryn",United States,1992-05-14,7.783333333333333,Endeavour
+STS-49 EVA-4,AS-00239,"Akers, Thomas Dale",United States,1992-05-14,7.783333333333333,Endeavour
+DOS-7 EO-11 EVA-1,AS-00208,"Viktorenko, Aleksandr Stepanovich",Russia / USSR,1992-07-08,2.05,Kvant-2/Mir
+DOS-7 EO-11 EVA-1,AS-00272,"Kaleri, Aleksandr Yurievich",Russia / USSR,1992-07-08,2.05,Kvant-2/Mir
+DOS-7 EO-12 EVA-1,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1992-09-03,3.9166666666666665,Kvant-2/Mir
+DOS-7 EO-12 EVA-1,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1992-09-03,3.9166666666666665,Kvant-2/Mir
+DOS-7 EO-12 EVA-2,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1992-09-07,5.133333333333334,Kvant-2/Mir
+DOS-7 EO-12 EVA-2,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1992-09-07,5.133333333333334,Kvant-2/Mir
+DOS-7 EO-12 EVA-3,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1992-09-11,5.733333333333333,Kvant-2/Mir
+DOS-7 EO-12 EVA-3,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1992-09-11,5.733333333333333,Kvant-2/Mir
+DOS-7 EO-12 EVA-4,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1992-09-15,3.533333333333333,Kvant-2/Mir
+DOS-7 EO-12 EVA-4,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1992-09-15,3.533333333333333,Kvant-2/Mir
+STS-54 EVA-1,AS-00251,"Harbaugh, Gregory Jordan",United States,1993-01-17,4.533333333333333,Endeavour
+STS-54 EVA-1,AS-00267,"Runco, Mario, Jr",United States,1993-01-17,4.533333333333333,Endeavour
+DOS-7 EO-13 EVA-1,AS-00236,"Manakov, Gennadiy Mikhailovich",Russia / USSR,1993-04-19,5.4,Kvant-2/Mir
+DOS-7 EO-13 EVA-1,AS-00293,"Poleshchuk, Aleksandr Fyodorovich",Russia / USSR,1993-04-19,5.4,Kvant-2/Mir
+DOS-7 EO-13 EVA-2,AS-00236,"Manakov, Gennadiy Mikhailovich",Russia / USSR,1993-06-18,4.55,Kvant-2/Mir
+DOS-7 EO-13 EVA-2,AS-00293,"Poleshchuk, Aleksandr Fyodorovich",Russia / USSR,1993-06-18,4.55,Kvant-2/Mir
+STS-57 EVA-1,AS-00232,"Low, George *David",United States,1993-06-25,5.916666666666667,Endeavour
+STS-57 EVA-1,AS-00301,"Wisoff, Peter *Jeffrey Kelsay 'Jeff'",United States,1993-06-25,5.916666666666667,Endeavour
+DOS-7 EO-14 EVA-1,AS-00303,"Tsibliev, Vasiliy Vasilevich",Russia / USSR,1993-09-16,4.283333333333333,Kvant-2/Mir
+DOS-7 EO-14 EVA-1,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1993-09-16,4.283333333333333,Kvant-2/Mir
+STS-51 EVA-1,AS-00307,"Walz, Carl Erwin",United States,1993-09-16,7.133333333333334,Discovery
+STS-51 EVA-1,AS-00305,"Newman, James Hansen",United States,1993-09-16,7.133333333333334,Discovery
+DOS-7 EO-14 EVA-2,AS-00303,"Tsibliev, Vasiliy Vasilevich",Russia / USSR,1993-09-20,3.2333333333333334,Kvant-2/Mir
+DOS-7 EO-14 EVA-2,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1993-09-20,3.2333333333333334,Kvant-2/Mir
+DOS-7 EO-14 EVA-3,AS-00303,"Tsibliev, Vasiliy Vasilevich",Russia / USSR,1993-09-28,1.95,Kvant-2/Mir
+DOS-7 EO-14 EVA-3,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1993-09-28,1.95,Kvant-2/Mir
+DOS-7 EO-14 EVA-4,AS-00303,"Tsibliev, Vasiliy Vasilevich",Russia / USSR,1993-10-22,0.6333333333333333,Kvant-2/Mir
+DOS-7 EO-14 EVA-4,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1993-10-22,0.6333333333333333,Kvant-2/Mir
+DOS-7 EO-14 EVA-5,AS-00303,"Tsibliev, Vasiliy Vasilevich",Russia / USSR,1993-10-29,4.383333333333334,Kvant-2/Mir
+DOS-7 EO-14 EVA-5,AS-00117,"Serebrov, Aleksandr Aleksandrovich",Russia / USSR,1993-10-29,4.383333333333334,Kvant-2/Mir
+STS-61 EVA-1,AS-00170,"Hoffman, Jeffrey Alan",United States,1993-12-05,8.0,Endeavour/HST
+STS-61 EVA-1,AS-00123,"Musgrave, Franklin *Story",United States,1993-12-05,8.0,Endeavour/HST
+STS-61 EVA-2,AS-00229,"Thornton (Cordell), Kathryn",United States,1993-12-06,6.65,Endeavour/HST
+STS-61 EVA-2,AS-00239,"Akers, Thomas Dale",United States,1993-12-06,6.65,Endeavour/HST
+STS-61 EVA-2b,AS-00229,"Thornton (Cordell), Kathryn",United States,1993-12-06,0.03333333333333333,Endeavour/HST
+STS-61 EVA-2b,AS-00239,"Akers, Thomas Dale",United States,1993-12-06,0.03333333333333333,Endeavour/HST
+STS-61 EVA-3,AS-00170,"Hoffman, Jeffrey Alan",United States,1993-12-07,6.85,Endeavour/HST
+STS-61 EVA-3,AS-00123,"Musgrave, Franklin *Story",United States,1993-12-07,6.85,Endeavour/HST
+STS-61 EVA-4,AS-00229,"Thornton (Cordell), Kathryn",United States,1993-12-08,7.0,Endeavour/HST
+STS-61 EVA-4,AS-00239,"Akers, Thomas Dale",United States,1993-12-08,7.0,Endeavour/HST
+STS-61 EVA-5,AS-00170,"Hoffman, Jeffrey Alan",United States,1993-12-09,7.4,Endeavour/HST
+STS-61 EVA-5,AS-00123,"Musgrave, Franklin *Story",United States,1993-12-09,7.4,Endeavour/HST
+DOS-7 EO-16 EVA-1,AS-00315,"Malenchenko, Yuriy Ivanovich",Russia / USSR,1994-09-09,5.083333333333333,Kvant-2/Mir
+DOS-7 EO-16 EVA-1,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1994-09-09,5.083333333333333,Kvant-2/Mir
+DOS-7 EO-16 EVA-2,AS-00315,"Malenchenko, Yuriy Ivanovich",Russia / USSR,1994-09-13,6.016666666666667,Kvant-2/Mir
+DOS-7 EO-16 EVA-2,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1994-09-13,6.016666666666667,Kvant-2/Mir
+STS-64 EVA-1,AS-00222,"Lee, Mark Charles",United States,1994-09-16,6.883333333333333,Discovery
+STS-64 EVA-1,AS-00241,"Meade, Carl Joseph",United States,1994-09-16,6.883333333333333,Discovery
+STS-63 EVA-1,AS-00275,"Foale, Colin *Michael",United States,1995-02-09,4.716666666666667,Discovery
+STS-63 EVA-1,AS-00297,"Harris, Bernard Anthony, Jr",United States,1995-02-09,4.716666666666667,Discovery
+DOS-7 EO-18 EVA-1,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,1995-05-12,6.233333333333333,Kvant-2/Mir
+DOS-7 EO-18 EVA-1,AS-00107,"Strekalov, Gennadiy Mikhailovich",Russia / USSR,1995-05-12,6.233333333333333,Kvant-2/Mir
+DOS-7 EO-18 EVA-2,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,1995-05-17,6.7,Kvant-2/Mir
+DOS-7 EO-18 EVA-2,AS-00107,"Strekalov, Gennadiy Mikhailovich",Russia / USSR,1995-05-17,6.7,Kvant-2/Mir
+DOS-7 EO-18 EVA-3,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,1995-05-22,5.25,Kvant-2/Mir
+DOS-7 EO-18 EVA-3,AS-00107,"Strekalov, Gennadiy Mikhailovich",Russia / USSR,1995-05-22,5.25,Kvant-2/Mir
+DOS-7 EO-18 EVA-4,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,1995-05-28,0.3333333333333333,Mir
+DOS-7 EO-18 EVA-4,AS-00107,"Strekalov, Gennadiy Mikhailovich",Russia / USSR,1995-05-28,0.3333333333333333,Mir
+DOS-7 EO-18 EVA-5,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,1995-06-01,0.38333333333333336,Mir
+DOS-7 EO-18 EVA-5,AS-00107,"Strekalov, Gennadiy Mikhailovich",Russia / USSR,1995-06-01,0.38333333333333336,Mir
+DOS-7 EO-19 EVA-1,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1995-07-14,5.566666666666666,Kvant-2/Mir
+DOS-7 EO-19 EVA-1,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1995-07-14,5.566666666666666,Kvant-2/Mir
+DOS-7 EO-19 EVA-2,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1995-07-19,3.1166666666666667,Kvant-2/Mir
+DOS-7 EO-19 EVA-2,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1995-07-19,3.1166666666666667,Kvant-2/Mir
+DOS-7 EO-19 EVA-3,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1995-07-21,5.833333333333333,Kvant-2/Mir
+DOS-7 EO-19 EVA-3,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1995-07-21,5.833333333333333,Kvant-2/Mir
+STS-69 EVA-1,AS-00266,"Voss, James Shelton",United States,1995-09-16,6.883333333333333,Endeavour
+STS-69 EVA-1,AS-00338,"Gernhardt, Michael Landon",United States,1995-09-16,6.883333333333333,Endeavour
+DOS-7 EO-20 EVA-1,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1995-10-20,5.266666666666667,Kvant-2/Mir
+DOS-7 EO-20 EVA-1,AS-00337,"Reiter, Thomas Arthur",Germany,1995-10-20,5.266666666666667,Kvant-2/Mir
+DOS-7 EO-20 EVA-2,AS-00336,"Gidzenko, Yuriy Pavlovich",Russia / USSR,1995-12-08,0.4666666666666667,Mir
+DOS-7 EO-20 EVA-2,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1995-12-08,0.4666666666666667,Mir
+STS-72 EVA-1,AS-00318,"Chiao, Leroy",United States,1996-01-15,6.3,Endeavour
+STS-72 EVA-1,AS-00348,"Barry, Daniel Thomas",United States,1996-01-15,6.3,Endeavour
+STS-72 EVA-2,AS-00318,"Chiao, Leroy",United States,1996-01-17,7.0,Endeavour
+STS-72 EVA-2,AS-00346,"Scott, Winston Elliott",United States,1996-01-17,7.0,Endeavour
+DOS-7 EO-20 EVA-3,AS-00336,"Gidzenko, Yuriy Pavlovich",Russia / USSR,1996-02-08,3.0833333333333335,Kvant-2/Mir
+DOS-7 EO-20 EVA-3,AS-00337,"Reiter, Thomas Arthur",Germany,1996-02-08,3.0833333333333335,Kvant-2/Mir
+DOS-7 EO-21 EVA-1,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,1996-03-15,5.833333333333333,Kvant-2/Mir
+DOS-7 EO-21 EVA-1,AS-00312,"Usachyov, Yuriy Vladimirovich",Russia / USSR,1996-03-15,5.833333333333333,Kvant-2/Mir
+STS-76 EVA-1,AS-00248,"Godwin, Linda Maxine",United States,1996-03-27,6.383333333333334,Atlantis/Mir
+STS-76 EVA-1,AS-00291,"Clifford, Michael *Richard Uram",United States,1996-03-27,6.383333333333334,Atlantis/Mir
+DOS-7 EO-21 EVA-2,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,1996-05-20,5.333333333333333,Kvant-2/Mir
+DOS-7 EO-21 EVA-2,AS-00312,"Usachyov, Yuriy Vladimirovich",Russia / USSR,1996-05-20,5.333333333333333,Kvant-2/Mir
+DOS-7 EO-21 EVA-3,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,1996-05-24,5.7,Kvant-2/Mir
+DOS-7 EO-21 EVA-3,AS-00312,"Usachyov, Yuriy Vladimirovich",Russia / USSR,1996-05-24,5.7,Kvant-2/Mir
+DOS-7 EO-21 EVA-4,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,1996-05-30,4.333333333333333,Kvant-2/Mir
+DOS-7 EO-21 EVA-4,AS-00312,"Usachyov, Yuriy Vladimirovich",Russia / USSR,1996-05-30,4.333333333333333,Kvant-2/Mir
+DOS-7 EO-21 EVA-5,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,1996-06-06,3.55,Kvant-2/Mir
+DOS-7 EO-21 EVA-5,AS-00312,"Usachyov, Yuriy Vladimirovich",Russia / USSR,1996-06-06,3.55,Kvant-2/Mir
+DOS-7 EO-21 EVA-6,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,1996-06-13,5.7,Kvant-2/Mir
+DOS-7 EO-21 EVA-6,AS-00312,"Usachyov, Yuriy Vladimirovich",Russia / USSR,1996-06-13,5.7,Kvant-2/Mir
+STS-80 EVA-1,AS-00258,"Jernigan, Tamara Elizabeth",United States,1996-11-29,0.7666666666666667,Columbia
+STS-80 EVA-1,AS-00314,"Jones, Thomas David",United States,1996-11-29,0.7666666666666667,Columbia
+DOS-7 EO-22 EVA-1,AS-00358,"Korzun, Valeriy Grigor'evich",Russia / USSR,1996-12-02,5.966666666666667,Kvant-2/Mir
+DOS-7 EO-22 EVA-1,AS-00272,"Kaleri, Aleksandr Yurievich",Russia / USSR,1996-12-02,5.966666666666667,Kvant-2/Mir
+DOS-7 EO-22 EVA-2,AS-00358,"Korzun, Valeriy Grigor'evich",Russia / USSR,1996-12-09,6.633333333333333,Kvant-2/Mir
+DOS-7 EO-22 EVA-2,AS-00272,"Kaleri, Aleksandr Yurievich",Russia / USSR,1996-12-09,6.633333333333333,Kvant-2/Mir
+STS-82 EVA-1,AS-00222,"Lee, Mark Charles",United States,1997-02-14,6.816666666666666,Discovery/HST
+STS-82 EVA-1,AS-00323,"Smith, Steven Lee",United States,1997-02-14,6.816666666666666,Discovery/HST
+STS-82 EVA-2,AS-00251,"Harbaugh, Gregory Jordan",United States,1997-02-15,7.516666666666667,Discovery/HST
+STS-82 EVA-2,AS-00325,"Tanner, Joseph Richard",United States,1997-02-15,7.516666666666667,Discovery/HST
+STS-82 EVA-3,AS-00222,"Lee, Mark Charles",United States,1997-02-16,7.233333333333333,Discovery/HST
+STS-82 EVA-3,AS-00323,"Smith, Steven Lee",United States,1997-02-16,7.233333333333333,Discovery/HST
+STS-82 EVA-4,AS-00251,"Harbaugh, Gregory Jordan",United States,1997-02-17,6.6,Discovery/HST
+STS-82 EVA-4,AS-00325,"Tanner, Joseph Richard",United States,1997-02-17,6.6,Discovery/HST
+STS-82 EVA-5,AS-00222,"Lee, Mark Charles",United States,1997-02-18,5.45,Discovery/HST
+STS-82 EVA-5,AS-00323,"Smith, Steven Lee",United States,1997-02-18,5.45,Discovery/HST
+DOS-7 EO-23 EVA-1,AS-00303,"Tsibliev, Vasiliy Vasilevich",Russia / USSR,1997-04-29,4.983333333333333,Kvant-2/Mir
+DOS-7 EO-23 EVA-1,AS-00321,"Linenger, Jerry Michael",United States,1997-04-29,4.983333333333333,Kvant-2/Mir
+DOS-7 EO-24 EVA-1,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1997-08-22,3.4833333333333334,Mir/Spektr
+DOS-7 EO-24 EVA-1,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,1997-08-22,3.4833333333333334,Mir/Spektr
+DOS-7 EO-24 EVA-2,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1997-09-06,6.0,Kvant-2/Mir
+DOS-7 EO-24 EVA-2,AS-00275,"Foale, Colin *Michael",United States,1997-09-06,6.0,Kvant-2/Mir
+STS-86 EVA-1,AS-00327,"Parazynski, Scott Edward",United States,1997-10-01,5.083333333333333,Atlantis/Mir
+STS-86 EVA-1,AS-00125,"Titov, Vladimir Georgevich",Russia / USSR,1997-10-01,5.083333333333333,Atlantis/Mir
+DOS-7 EO-24 EVA-3,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1997-10-20,6.633333333333333,Mir/Spektr
+DOS-7 EO-24 EVA-3,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,1997-10-20,6.633333333333333,Mir/Spektr
+DOS-7 EO-24 EVA-4,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1997-11-03,6.066666666666666,Kvant-2/Mir
+DOS-7 EO-24 EVA-4,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,1997-11-03,6.066666666666666,Kvant-2/Mir
+DOS-7 EO-24 EVA-4b,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1997-11-03,0.15,Kvant-2/Mir
+DOS-7 EO-24 EVA-4b,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,1997-11-03,0.15,Kvant-2/Mir
+DOS-7 EO-24 EVA-5,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1997-11-06,6.183333333333334,Kvant-2/Mir
+DOS-7 EO-24 EVA-5,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,1997-11-06,6.183333333333334,Kvant-2/Mir
+STS-87 EVA-1,AS-00346,"Scott, Winston Elliott",United States,1997-11-24,7.916666666666667,Columbia
+STS-87 EVA-1,AS-00374,Doi Takao,Japan,1997-11-24,7.916666666666667,Columbia
+STS-87 EVA-2,AS-00346,"Scott, Winston Elliott",United States,1997-12-03,5.05,Columbia
+STS-87 EVA-2,AS-00374,Doi Takao,Japan,1997-12-03,5.05,Columbia
+DOS-7 EO-24 EVA-6,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1998-01-08,3.0833333333333335,Kvant-2/Mir
+DOS-7 EO-24 EVA-6,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,1998-01-08,3.0833333333333335,Kvant-2/Mir
+DOS-7 EO-24 EVA-7,AS-00212,"Solov'yov, Anatoliy Yakovlevich",Russia / USSR,1998-01-14,5.35,Kvant-2/Mir
+DOS-7 EO-24 EVA-7,AS-00310,"Wolf, David Alexander",United States,1998-01-14,5.35,Kvant-2/Mir
+DOS-7 EO-25 EVA-1,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1998-03-03,1.15,Kvant-2/Mir
+DOS-7 EO-25 EVA-1,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1998-03-03,1.15,Kvant-2/Mir
+DOS-7 EO-25 EVA-2,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1998-04-01,6.666666666666667,Kvant-2/Mir
+DOS-7 EO-25 EVA-2,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1998-04-01,6.666666666666667,Kvant-2/Mir
+DOS-7 EO-25 EVA-3,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1998-04-06,4.366666666666666,Kvant-2/Mir
+DOS-7 EO-25 EVA-3,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1998-04-06,4.366666666666666,Kvant-2/Mir
+DOS-7 EO-25 EVA-4,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1998-04-11,7.033333333333333,Kvant-2/Mir
+DOS-7 EO-25 EVA-4,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1998-04-11,7.033333333333333,Kvant-2/Mir
+DOS-7 EO-25 EVA-5,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1998-04-17,6.55,Kvant-2/Mir
+DOS-7 EO-25 EVA-5,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1998-04-17,6.55,Kvant-2/Mir
+DOS-7 EO-25 EVA-6,AS-00316,"Musabaev, Talgat Amangel'dievich",Kazakhstan,1998-04-22,6.35,Kvant-2/Mir
+DOS-7 EO-25 EVA-6,AS-00333,"Budarin, Nikolai Nikolaevich",Russia / USSR,1998-04-22,6.35,Kvant-2/Mir
+DOS-7 EO-26 EVA-1,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,1998-09-15,0.48333333333333334,Mir
+DOS-7 EO-26 EVA-1,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1998-09-15,0.48333333333333334,Mir
+DOS-7 EO-26 EVA-2,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,1998-11-10,6.1,Kvant-2/Mir
+DOS-7 EO-26 EVA-2,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1998-11-10,6.1,Kvant-2/Mir
+STS-88 EVA-1,AS-00199,"Ross, Jerry Lynn",United States,1998-12-07,7.416666666666667,Endeavour/ISS
+STS-88 EVA-1,AS-00305,"Newman, James Hansen",United States,1998-12-07,7.416666666666667,Endeavour/ISS
+STS-88 EVA-2,AS-00199,"Ross, Jerry Lynn",United States,1998-12-09,7.083333333333333,Endeavour/ISS
+STS-88 EVA-2,AS-00305,"Newman, James Hansen",United States,1998-12-09,7.083333333333333,Endeavour/ISS
+STS-88 EVA-3,AS-00199,"Ross, Jerry Lynn",United States,1998-12-12,7.016666666666667,Endeavour/ISS
+STS-88 EVA-3,AS-00305,"Newman, James Hansen",United States,1998-12-12,7.016666666666667,Endeavour/ISS
+DOS-7 EO-27 EVA-1,AS-00245,"Afanas'ev, Viktor Mikhailovich",Russia / USSR,1999-04-16,6.3,Kvant-2/Mir
+DOS-7 EO-27 EVA-1,AS-00304,"Haignere, Jean-Pierre",France,1999-04-16,6.3,Kvant-2/Mir
+STS-96 EVA-1,AS-00258,"Jernigan, Tamara Elizabeth",United States,1999-05-30,8.016666666666667,Discovery/ISS
+STS-96 EVA-1,AS-00348,"Barry, Daniel Thomas",United States,1999-05-30,8.016666666666667,Discovery/ISS
+DOS-7 EO-27 EVA-2,AS-00245,"Afanas'ev, Viktor Mikhailovich",Russia / USSR,1999-07-23,6.116666666666666,Kvant-2/Mir
+DOS-7 EO-27 EVA-2,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1999-07-23,6.116666666666666,Kvant-2/Mir
+DOS-7 EO-27 EVA-3,AS-00245,"Afanas'ev, Viktor Mikhailovich",Russia / USSR,1999-07-28,5.366666666666666,Kvant-2/Mir
+DOS-7 EO-27 EVA-3,AS-00281,"Avdeev, Sergei Vasil'evich",Russia / USSR,1999-07-28,5.366666666666666,Kvant-2/Mir
+STS-103 EVA-1,AS-00323,"Smith, Steven Lee",United States,1999-12-22,8.45,Discovery/HST
+STS-103 EVA-1,AS-00330,"Grunsfeld, John Mace",United States,1999-12-22,8.45,Discovery/HST
+STS-103 EVA-2,AS-00275,"Foale, Colin *Michael",United States,1999-12-23,8.383333333333333,Discovery/HST
+STS-103 EVA-2,AS-00284,"Nicollier, Claude",Switzerland,1999-12-23,8.383333333333333,Discovery/HST
+STS-103 EVA-3,AS-00323,"Smith, Steven Lee",United States,1999-12-24,8.25,Discovery/HST
+STS-103 EVA-3,AS-00330,"Grunsfeld, John Mace",United States,1999-12-24,8.25,Discovery/HST
+DOS-7 EO-28 EVA-1,AS-00399,"Zalyotin, Sergey Viktorovich",Russia / USSR,2000-05-12,5.033333333333333,Kvant-2/Mir
+DOS-7 EO-28 EVA-1,AS-00272,"Kaleri, Aleksandr Yurievich",Russia / USSR,2000-05-12,5.033333333333333,Kvant-2/Mir
+STS-101 EVA-1,AS-00400,"Williams, Jeffrey Nels",United States,2000-05-22,6.783333333333333,Atlantis/ISS
+STS-101 EVA-1,AS-00266,"Voss, James Shelton",United States,2000-05-22,6.783333333333333,Atlantis/ISS
+STS-106 EVA-1,AS-00366,"Lu, Edward Tsang",United States,2000-09-11,6.316666666666666,Atlantis/ISS
+STS-106 EVA-1,AS-00315,"Malenchenko, Yuriy Ivanovich",Russia / USSR,2000-09-11,6.316666666666666,Atlantis/ISS
+STS-92 EVA-1,AS-00318,"Chiao, Leroy",United States,2000-10-15,6.5,Discovery/ISS
+STS-92 EVA-1,AS-00309,"McArthur, William Surles 'Bill', Jr",United States,2000-10-15,6.5,Discovery/ISS
+STS-92 EVA-2,AS-00301,"Wisoff, Peter *Jeffrey Kelsay 'Jeff'",United States,2000-10-16,7.15,Discovery/ISS
+STS-92 EVA-2,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2000-10-16,7.15,Discovery/ISS
+STS-92 EVA-3,AS-00318,"Chiao, Leroy",United States,2000-10-17,6.85,Discovery/ISS
+STS-92 EVA-3,AS-00309,"McArthur, William Surles 'Bill', Jr",United States,2000-10-17,6.85,Discovery/ISS
+STS-92 EVA-4,AS-00301,"Wisoff, Peter *Jeffrey Kelsay 'Jeff'",United States,2000-10-18,6.95,Discovery/ISS
+STS-92 EVA-4,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2000-10-18,6.95,Discovery/ISS
+STS-97 EVA-1,AS-00325,"Tanner, Joseph Richard",United States,2000-12-03,7.616666666666667,Endeavour/ISS
+STS-97 EVA-1,AS-00365,"Noriega, Carlos Ismael",United States,2000-12-03,7.616666666666667,Endeavour/ISS
+STS-97 EVA-2,AS-00325,"Tanner, Joseph Richard",United States,2000-12-05,6.666666666666667,Endeavour/ISS
+STS-97 EVA-2,AS-00365,"Noriega, Carlos Ismael",United States,2000-12-05,6.666666666666667,Endeavour/ISS
+STS-97 EVA-3,AS-00325,"Tanner, Joseph Richard",United States,2000-12-07,5.216666666666667,Endeavour/ISS
+STS-97 EVA-3,AS-00365,"Noriega, Carlos Ismael",United States,2000-12-07,5.216666666666667,Endeavour/ISS
+STS-98 EVA-1,AS-00314,"Jones, Thomas David",United States,2001-02-10,7.65,Atlantis/ISS
+STS-98 EVA-1,AS-00368,"Curbeam, Robert Lee",United States,2001-02-10,7.65,Atlantis/ISS
+STS-98 EVA-1b,AS-00314,"Jones, Thomas David",United States,2001-02-10,0.05,Atlantis/ISS
+STS-98 EVA-1b,AS-00368,"Curbeam, Robert Lee",United States,2001-02-10,0.05,Atlantis/ISS
+STS-98 EVA-2,AS-00314,"Jones, Thomas David",United States,2001-02-12,6.883333333333333,Atlantis/ISS
+STS-98 EVA-2,AS-00368,"Curbeam, Robert Lee",United States,2001-02-12,6.883333333333333,Atlantis/ISS
+STS-98 EVA-3,AS-00314,"Jones, Thomas David",United States,2001-02-14,5.483333333333333,Atlantis/ISS
+STS-98 EVA-3,AS-00368,"Curbeam, Robert Lee",United States,2001-02-14,5.483333333333333,Atlantis/ISS
+STS-102 EVA-1,AS-00266,"Voss, James Shelton",United States,2001-03-11,9.0,Discovery/ISS
+STS-102 EVA-1,AS-00292,"Helms, Susan Jane",United States,2001-03-11,9.0,Discovery/ISS
+STS-102 EVA-2,AS-00353,"Thomas, Andrew Sydney Withiel",United States,2001-03-13,6.433333333333334,Discovery/ISS
+STS-102 EVA-2,AS-00407,"Richards, Paul William",United States,2001-03-13,6.433333333333334,Discovery/ISS
+STS-102 EVA-2b,AS-00353,"Thomas, Andrew Sydney Withiel",United States,2001-03-13,0.3,Discovery/ISS
+STS-102 EVA-2b,AS-00407,"Richards, Paul William",United States,2001-03-13,0.3,Discovery/ISS
+STS-100 EVA-1,AS-00344,"Hadfield, Chris Austin",Canada,2001-04-22,7.2,Endeavour/ISS
+STS-100 EVA-1,AS-00327,"Parazynski, Scott Edward",United States,2001-04-22,7.2,Endeavour/ISS
+STS-100 EVA-2,AS-00344,"Hadfield, Chris Austin",Canada,2001-04-24,7.683333333333334,Endeavour/ISS
+STS-100 EVA-2,AS-00327,"Parazynski, Scott Edward",United States,2001-04-24,7.683333333333334,Endeavour/ISS
+ISS VKD-1,AS-00312,"Usachyov, Yuriy Vladimirovich",Russia / USSR,2001-06-08,0.7666666666666667,ISS
+ISS VKD-1,AS-00266,"Voss, James Shelton",United States,2001-06-08,0.7666666666666667,ISS
+STS-104 EVA-1,AS-00338,"Gernhardt, Michael Landon",United States,2001-07-15,6.05,Atlantis/ISS
+STS-104 EVA-1,AS-00377,"Reilly, James Francis, II",United States,2001-07-15,6.05,Atlantis/ISS
+STS-104 EVA-2,AS-00338,"Gernhardt, Michael Landon",United States,2001-07-18,6.5,Atlantis/ISS
+STS-104 EVA-2,AS-00377,"Reilly, James Francis, II",United States,2001-07-18,6.5,Atlantis/ISS
+STS-104 EVA-3,AS-00338,"Gernhardt, Michael Landon",United States,2001-07-21,5.05,ISS/Atlantis
+STS-104 EVA-3,AS-00377,"Reilly, James Francis, II",United States,2001-07-21,5.05,ISS/Atlantis
+STS-105 EVA-1,AS-00348,"Barry, Daniel Thomas",United States,2001-08-16,6.283333333333333,Discovery/ISS
+STS-105 EVA-1,AS-00412,"Forrester, Patrick Graham",United States,2001-08-16,6.283333333333333,Discovery/ISS
+STS-105 EVA-2,AS-00348,"Barry, Daniel Thomas",United States,2001-08-18,5.533333333333333,Discovery/ISS
+STS-105 EVA-2,AS-00412,"Forrester, Patrick Graham",United States,2001-08-18,5.533333333333333,Discovery/ISS
+ISS VKD-2,AS-00413,"Tyurin, Mikhail Vladislavovich",Russia / USSR,2001-10-08,5.1,ISS
+ISS VKD-2,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,2001-10-08,5.1,ISS
+ISS VKD-3,AS-00413,"Tyurin, Mikhail Vladislavovich",Russia / USSR,2001-10-15,6.116666666666666,ISS
+ISS VKD-3,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,2001-10-15,6.116666666666666,ISS
+ISS VKD-4,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,2001-11-12,5.383333333333334,ISS
+ISS VKD-4,AS-00240,"Culbertson, Frank Lee, Jr",United States,2001-11-12,5.383333333333334,ISS
+ISS VKD-4a,AS-00332,"Dezhurov, Vladimir Nikolaevich",Russia / USSR,2001-12-03,3.0833333333333335,ISS
+ISS VKD-4a,AS-00413,"Tyurin, Mikhail Vladislavovich",Russia / USSR,2001-12-03,3.0833333333333335,ISS
+STS-108 EVA-1,AS-00248,"Godwin, Linda Maxine",United States,2001-12-10,4.266666666666667,Endeavour/ISS
+STS-108 EVA-1,AS-00416,"Tani, Daniel Michio",United States,2001-12-10,4.266666666666667,Endeavour/ISS
+ISS VKD-5,AS-00307,"Walz, Carl Erwin",United States,2002-01-14,6.3,ISS
+ISS VKD-5,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,2002-01-14,6.3,ISS
+ISS VKD-6,AS-00306,"Bursch, Daniel Wheeler",United States,2002-01-25,6.283333333333333,ISS
+ISS VKD-6,AS-00349,"Onufrienko, Yuriy Ivanovich",Russia / USSR,2002-01-25,6.283333333333333,ISS
+ISS US EVA-1,AS-00307,"Walz, Carl Erwin",United States,2002-02-20,5.833333333333333,ISS
+ISS US EVA-1,AS-00306,"Bursch, Daniel Wheeler",United States,2002-02-20,5.833333333333333,ISS
+STS-109 EVA-1,AS-00330,"Grunsfeld, John Mace",United States,2002-03-04,7.133333333333334,Columbia
+STS-109 EVA-1,AS-00354,"Linnehan, Richard Michael",United States,2002-03-04,7.133333333333334,Columbia
+STS-109 EVA-2,AS-00305,"Newman, James Hansen",United States,2002-03-05,7.366666666666666,Columbia
+STS-109 EVA-2,AS-00418,"Massimino, Michael James",United States,2002-03-05,7.366666666666666,Columbia
+STS-109 EVA-3,AS-00330,"Grunsfeld, John Mace",United States,2002-03-06,6.85,Columbia
+STS-109 EVA-3,AS-00354,"Linnehan, Richard Michael",United States,2002-03-06,6.85,Columbia
+STS-109 EVA-4,AS-00305,"Newman, James Hansen",United States,2002-03-07,7.566666666666666,Columbia
+STS-109 EVA-4,AS-00418,"Massimino, Michael James",United States,2002-03-07,7.566666666666666,Columbia
+STS-109 EVA-5,AS-00330,"Grunsfeld, John Mace",United States,2002-03-08,7.4,Columbia
+STS-109 EVA-5,AS-00354,"Linnehan, Richard Michael",United States,2002-03-08,7.4,Columbia
+STS-110 EVA-1,AS-00323,"Smith, Steven Lee",United States,2002-04-11,7.85,ISS
+STS-110 EVA-1,AS-00420,"Walheim, Rex Joseph",United States,2002-04-11,7.85,ISS
+STS-110 EVA-2,AS-00199,"Ross, Jerry Lynn",United States,2002-04-13,7.566666666666666,ISS
+STS-110 EVA-2,AS-00421,"Morin, Lee Miller Emile",United States,2002-04-13,7.566666666666666,ISS
+STS-110 EVA-3,AS-00323,"Smith, Steven Lee",United States,2002-04-14,6.516666666666667,ISS
+STS-110 EVA-3,AS-00420,"Walheim, Rex Joseph",United States,2002-04-14,6.516666666666667,ISS
+STS-110 EVA-4,AS-00199,"Ross, Jerry Lynn",United States,2002-04-16,6.666666666666667,ISS
+STS-110 EVA-4,AS-00421,"Morin, Lee Miller Emile",United States,2002-04-16,6.666666666666667,ISS
+STS-111 EVA-1,AS-00425,"Perrin, Phillipe",France,2002-06-09,7.333333333333333,ISS
+STS-111 EVA-1,AS-00204,"Chang-Diaz, Franklin Ramon",United States,2002-06-09,7.333333333333333,ISS
+STS-111 EVA-2,AS-00425,"Perrin, Phillipe",France,2002-06-11,5.1,ISS
+STS-111 EVA-2,AS-00204,"Chang-Diaz, Franklin Ramon",United States,2002-06-11,5.1,ISS
+STS-111 EVA-3,AS-00425,"Perrin, Phillipe",France,2002-06-13,7.35,ISS
+STS-111 EVA-3,AS-00204,"Chang-Diaz, Franklin Ramon",United States,2002-06-13,7.35,ISS
+ISS VKD-7/A,AS-00358,"Korzun, Valeriy Grigor'evich",Russia / USSR,2002-08-16,0.48333333333333334,ISS
+ISS VKD-7/A,AS-00426,"Whitson, Peggy Annette",United States,2002-08-16,0.48333333333333334,ISS
+ISS VKD-7,AS-00358,"Korzun, Valeriy Grigor'evich",Russia / USSR,2002-08-16,4.75,ISS
+ISS VKD-7,AS-00426,"Whitson, Peggy Annette",United States,2002-08-16,4.75,ISS
+ISS VKD-8,AS-00358,"Korzun, Valeriy Grigor'evich",Russia / USSR,2002-08-26,5.716666666666667,ISS
+ISS VKD-8,AS-00427,"Treshchyov, Sergey Yevgenievich",Russia / USSR,2002-08-26,5.716666666666667,ISS
+STS-112 EVA-1,AS-00310,"Wolf, David Alexander",United States,2002-10-10,7.133333333333334,ISS
+STS-112 EVA-1,AS-00429,"Sellers, Piers John",United States,2002-10-10,7.133333333333334,ISS
+STS-112 EVA-2,AS-00310,"Wolf, David Alexander",United States,2002-10-12,6.15,ISS
+STS-112 EVA-2,AS-00429,"Sellers, Piers John",United States,2002-10-12,6.15,ISS
+STS-112 EVA-3,AS-00310,"Wolf, David Alexander",United States,2002-10-14,6.716666666666667,ISS
+STS-112 EVA-3,AS-00429,"Sellers, Piers John",United States,2002-10-14,6.716666666666667,ISS
+STS-113 EVA-1,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2002-11-26,6.833333333333333,ISS
+STS-113 EVA-1,AS-00432,"Herrington, John Bennett",United States,2002-11-26,6.833333333333333,ISS
+STS-113 EVA-2,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2002-11-28,6.233333333333333,ISS
+STS-113 EVA-2,AS-00432,"Herrington, John Bennett",United States,2002-11-28,6.233333333333333,ISS
+STS-113 EVA-3,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2002-11-30,7.05,ISS
+STS-113 EVA-3,AS-00432,"Herrington, John Bennett",United States,2002-11-30,7.05,ISS
+ISS US EVA-2,AS-00278,"Bowersox, Kenneth Dwane",United States,2003-01-15,7.45,ISS
+ISS US EVA-2,AS-00433,"Pettit, Donald Roy",United States,2003-01-15,7.45,ISS
+ISS US EVA-3,AS-00278,"Bowersox, Kenneth Dwane",United States,2003-04-08,6.483333333333333,ISS
+ISS US EVA-3,AS-00433,"Pettit, Donald Roy",United States,2003-04-08,6.483333333333333,ISS
+ISS VKD-9,AS-00275,"Foale, Colin *Michael",United States,2004-02-26,4.35,ISS
+ISS VKD-9,AS-00272,"Kaleri, Aleksandr Yurievich",Russia / USSR,2004-02-26,4.35,ISS
+ISS VKD-9a,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2004-06-24,0.2833333333333333,ISS
+ISS VKD-9a,AS-00439,"Fincke, Edward *Michael",United States,2004-06-24,0.2833333333333333,ISS
+ISS VKD-9b,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2004-06-30,5.933333333333334,ISS
+ISS VKD-9b,AS-00439,"Fincke, Edward *Michael",United States,2004-06-30,5.933333333333334,ISS
+ISS VKD-10,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2004-08-03,4.783333333333333,ISS
+ISS VKD-10,AS-00439,"Fincke, Edward *Michael",United States,2004-08-03,4.783333333333333,ISS
+ISS VKD-11,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2004-09-03,5.733333333333333,ISS
+ISS VKD-11,AS-00439,"Fincke, Edward *Michael",United States,2004-09-03,5.733333333333333,ISS
+ISS VKD-12,AS-00318,"Chiao, Leroy",United States,2005-01-26,5.8,ISS
+ISS VKD-12,AS-00379,"Sharipov, Salizhan Shakirovich",Russia / USSR,2005-01-26,5.8,ISS
+ISS VKD-13,AS-00379,"Sharipov, Salizhan Shakirovich",Russia / USSR,2005-03-28,4.816666666666666,ISS
+ISS VKD-13,AS-00318,"Chiao, Leroy",United States,2005-03-28,4.816666666666666,ISS
+STS-114 EVA-1,AS-00444,Noguchi Soichi,Japan,2005-07-30,7.0,Discovery
+STS-114 EVA-1,AS-00369,"Robinson, Stephen Kern",United States,2005-07-30,7.0,Discovery
+STS-114 EVA-2,AS-00444,Noguchi Soichi,Japan,2005-08-01,7.283333333333333,Discovery
+STS-114 EVA-2,AS-00369,"Robinson, Stephen Kern",United States,2005-08-01,7.283333333333333,Discovery
+STS-114 EVA-3,AS-00444,Noguchi Soichi,Japan,2005-08-03,6.05,Discovery
+STS-114 EVA-3,AS-00369,"Robinson, Stephen Kern",United States,2005-08-03,6.05,Discovery
+ISS VKD-14,AS-00216,"Krikalyov, Sergey Konstantinovich",Russia / USSR,2005-08-18,5.266666666666667,ISS
+ISS VKD-14,AS-00408,"Phillips, John Lynch",United States,2005-08-18,5.266666666666667,ISS
+ISS US EVA-4,AS-00309,"McArthur, William Surles 'Bill', Jr",United States,2005-11-07,5.433333333333334,ISS
+ISS US EVA-4,AS-00395,"Tokarev, Valeriy Ivanovich",Russia / USSR,2005-11-07,5.433333333333334,ISS
+ISS VKD-15,AS-00309,"McArthur, William Surles 'Bill', Jr",United States,2006-02-03,6.133333333333334,ISS
+ISS VKD-15,AS-00395,"Tokarev, Valeriy Ivanovich",Russia / USSR,2006-02-03,6.133333333333334,ISS
+ISS VKD-16,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,2006-06-01,6.933333333333334,ISS
+ISS VKD-16,AS-00400,"Williams, Jeffrey Nels",United States,2006-06-01,6.933333333333334,ISS
+STS-121 EVA-1,AS-00429,"Sellers, Piers John",United States,2006-07-08,7.616666666666667,ISS
+STS-121 EVA-1,AS-00450,"Fossum, Michael Edward",United States,2006-07-08,7.616666666666667,ISS
+STS-121 EVA-2,AS-00429,"Sellers, Piers John",United States,2006-07-10,6.866666666666667,ISS
+STS-121 EVA-2,AS-00450,"Fossum, Michael Edward",United States,2006-07-10,6.866666666666667,ISS
+STS-121 EVA-3,AS-00429,"Sellers, Piers John",United States,2006-07-12,7.266666666666667,ISS
+STS-121 EVA-3,AS-00450,"Fossum, Michael Edward",United States,2006-07-12,7.266666666666667,ISS
+ISS US EVA-5,AS-00400,"Williams, Jeffrey Nels",United States,2006-08-03,6.133333333333334,ISS
+ISS US EVA-5,AS-00337,"Reiter, Thomas Arthur",Germany,2006-08-03,6.133333333333334,ISS
+STS-115 EVA-1,AS-00325,"Tanner, Joseph Richard",United States,2006-09-12,6.516666666666667,ISS
+STS-115 EVA-1,AS-00454,"Stefanyshyn-Piper, Heidemarie Martha",United States,2006-09-12,6.516666666666667,ISS
+STS-115 EVA-2,AS-00402,"Burbank, Daniel Christopher",United States,2006-09-13,7.266666666666667,ISS
+STS-115 EVA-2,AS-00290,"MacLean, Steven Glenwood",Canada,2006-09-13,7.266666666666667,ISS
+STS-115 EVA-3,AS-00325,"Tanner, Joseph Richard",United States,2006-09-15,6.8,ISS
+STS-115 EVA-3,AS-00454,"Stefanyshyn-Piper, Heidemarie Martha",United States,2006-09-15,6.8,ISS
+ISS VKD-17,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2006-11-22,6.2,ISS
+ISS VKD-17,AS-00413,"Tyurin, Mikhail Vladislavovich",Russia / USSR,2006-11-22,6.2,ISS
+STS-116 EVA-1,AS-00368,"Curbeam, Robert Lee",United States,2006-12-12,6.683333333333334,ISS
+STS-116 EVA-1,AS-00458,"Fuglesang, Arne *Christer",Sweden,2006-12-12,6.683333333333334,ISS
+STS-116 EVA-2,AS-00368,"Curbeam, Robert Lee",United States,2006-12-14,5.1,ISS
+STS-116 EVA-2,AS-00458,"Fuglesang, Arne *Christer",Sweden,2006-12-14,5.1,ISS
+STS-116 EVA-3,AS-00368,"Curbeam, Robert Lee",United States,2006-12-16,7.55,ISS
+STS-116 EVA-3,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2006-12-16,7.55,ISS
+STS-116 EVA-4,AS-00368,"Curbeam, Robert Lee",United States,2006-12-18,6.716666666666667,ISS
+STS-116 EVA-4,AS-00458,"Fuglesang, Arne *Christer",Sweden,2006-12-18,6.716666666666667,ISS
+ISS US EVA-6,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2007-01-31,7.983333333333333,ISS
+ISS US EVA-6,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2007-01-31,7.983333333333333,ISS
+ISS US EVA-7,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2007-02-04,7.25,ISS
+ISS US EVA-7,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2007-02-04,7.25,ISS
+ISS US EVA-8,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2007-02-08,6.716666666666667,ISS
+ISS US EVA-8,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2007-02-08,6.716666666666667,ISS
+ISS VKD-17A,AS-00341,"Lopez-Alegria, Michael Eladio",United States,2007-02-22,6.383333333333334,ISS
+ISS VKD-17A,AS-00413,"Tyurin, Mikhail Vladislavovich",Russia / USSR,2007-02-22,6.383333333333334,ISS
+ISS VKD-18,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2007-05-30,5.816666666666666,ISS
+ISS VKD-18,AS-00461,"Kotov, Oleg Val'erevich",Russia / USSR,2007-05-30,5.816666666666666,ISS
+ISS VKD-19,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2007-06-06,5.683333333333334,ISS
+ISS VKD-19,AS-00461,"Kotov, Oleg Val'erevich",Russia / USSR,2007-06-06,5.683333333333334,ISS
+STS-117 EVA-1,AS-00377,"Reilly, James Francis, II",United States,2007-06-11,6.266666666666667,ISS
+STS-117 EVA-1,AS-00465,"Olivas, John Daniel",United States,2007-06-11,6.266666666666667,ISS
+STS-117 EVA-2,AS-00412,"Forrester, Patrick Graham",United States,2007-06-13,7.316666666666666,ISS
+STS-117 EVA-2,AS-00464,"Swanson, Steven Ray",United States,2007-06-13,7.316666666666666,ISS
+STS-117 EVA-3,AS-00377,"Reilly, James Francis, II",United States,2007-06-15,8.033333333333333,ISS
+STS-117 EVA-3,AS-00465,"Olivas, John Daniel",United States,2007-06-15,8.033333333333333,ISS
+STS-117 EVA-4,AS-00412,"Forrester, Patrick Graham",United States,2007-06-17,6.533333333333333,ISS
+STS-117 EVA-4,AS-00464,"Swanson, Steven Ray",United States,2007-06-17,6.533333333333333,ISS
+ISS US EVA-9,AS-00466,"Anderson, Clayton Conrad",United States,2007-07-23,7.7,ISS
+ISS US EVA-9,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2007-07-23,7.7,ISS
+STS-118 EVA-1,AS-00401,"Mastracchio, Richard Alan",United States,2007-08-11,6.333333333333333,ISS
+STS-118 EVA-1,AS-00383,"Williams, Dafydd Rhys",Canada,2007-08-11,6.333333333333333,ISS
+STS-118 EVA-2,AS-00383,"Williams, Dafydd Rhys",Canada,2007-08-13,6.55,ISS
+STS-118 EVA-2,AS-00401,"Mastracchio, Richard Alan",United States,2007-08-13,6.55,ISS
+STS-118 EVA-3,AS-00401,"Mastracchio, Richard Alan",United States,2007-08-15,5.516666666666667,ISS
+STS-118 EVA-3,AS-00466,"Anderson, Clayton Conrad",United States,2007-08-15,5.516666666666667,ISS
+STS-118 EVA-4,AS-00383,"Williams, Dafydd Rhys",Canada,2007-08-18,5.066666666666666,ISS
+STS-118 EVA-4,AS-00466,"Anderson, Clayton Conrad",United States,2007-08-18,5.066666666666666,ISS
+STS-120 EVA-1,AS-00327,"Parazynski, Scott Edward",United States,2007-10-26,6.25,ISS
+STS-120 EVA-1,AS-00472,"Wheelock, Douglas Harry",United States,2007-10-26,6.25,ISS
+STS-120 EVA-2,AS-00327,"Parazynski, Scott Edward",United States,2007-10-28,6.616666666666667,ISS
+STS-120 EVA-2,AS-00416,"Tani, Daniel Michio",United States,2007-10-28,6.616666666666667,ISS
+STS-120 EVA-3,AS-00327,"Parazynski, Scott Edward",United States,2007-10-30,7.2,ISS
+STS-120 EVA-3,AS-00472,"Wheelock, Douglas Harry",United States,2007-10-30,7.2,ISS
+STS-120 EVA-4,AS-00327,"Parazynski, Scott Edward",United States,2007-11-03,7.35,ISS
+STS-120 EVA-4,AS-00472,"Wheelock, Douglas Harry",United States,2007-11-03,7.35,ISS
+ISS US EVA-10,AS-00426,"Whitson, Peggy Annette",United States,2007-11-09,6.933333333333334,ISS
+ISS US EVA-10,AS-00315,"Malenchenko, Yuriy Ivanovich",Russia / USSR,2007-11-09,6.933333333333334,ISS
+ISS US EVA-11,AS-00426,"Whitson, Peggy Annette",United States,2007-11-20,7.3,ISS
+ISS US EVA-11,AS-00416,"Tani, Daniel Michio",United States,2007-11-20,7.3,ISS
+ISS US EVA-12,AS-00426,"Whitson, Peggy Annette",United States,2007-11-24,7.233333333333333,ISS
+ISS US EVA-12,AS-00416,"Tani, Daniel Michio",United States,2007-11-24,7.233333333333333,ISS
+ISS US EVA-13,AS-00426,"Whitson, Peggy Annette",United States,2007-12-18,6.95,ISS
+ISS US EVA-13,AS-00416,"Tani, Daniel Michio",United States,2007-12-18,6.95,ISS
+ISS US EVA-14,AS-00426,"Whitson, Peggy Annette",United States,2008-01-30,7.266666666666667,ISS
+ISS US EVA-14,AS-00416,"Tani, Daniel Michio",United States,2008-01-30,7.266666666666667,ISS
+STS-122 EVA-1,AS-00420,"Walheim, Rex Joseph",United States,2008-02-11,8.0,ISS
+STS-122 EVA-1,AS-00476,"Love, Stanley Glen",United States,2008-02-11,8.0,ISS
+STS-122 EVA-2,AS-00420,"Walheim, Rex Joseph",United States,2008-02-13,6.85,ISS
+STS-122 EVA-2,AS-00299,"Schlegel, Hans-Wilhelm",Germany,2008-02-13,6.85,ISS
+STS-122 EVA-3,AS-00420,"Walheim, Rex Joseph",United States,2008-02-15,7.45,ISS
+STS-122 EVA-3,AS-00476,"Love, Stanley Glen",United States,2008-02-15,7.45,ISS
+STS-123 EVA-1,AS-00354,"Linnehan, Richard Michael",United States,2008-03-14,7.1,ISS
+STS-123 EVA-1,AS-00480,"Reisman, Garrett Erin",United States,2008-03-14,7.1,ISS
+STS-123 EVA-2,AS-00354,"Linnehan, Richard Michael",United States,2008-03-15,7.233333333333333,ISS
+STS-123 EVA-2,AS-00479,"Foreman, Michael James",United States,2008-03-15,7.233333333333333,ISS
+STS-123 EVA-3,AS-00354,"Linnehan, Richard Michael",United States,2008-03-17,6.983333333333333,ISS
+STS-123 EVA-3,AS-00478,"Behnken, Robert Louis",United States,2008-03-17,6.983333333333333,ISS
+STS-123 EVA-4,AS-00479,"Foreman, Michael James",United States,2008-03-20,6.483333333333333,ISS
+STS-123 EVA-4,AS-00478,"Behnken, Robert Louis",United States,2008-03-20,6.483333333333333,ISS
+STS-123 EVA-5,AS-00479,"Foreman, Michael James",United States,2008-03-22,6.1,ISS
+STS-123 EVA-5,AS-00478,"Behnken, Robert Louis",United States,2008-03-22,6.1,ISS
+STS-124 EVA-1,AS-00450,"Fossum, Michael Edward",United States,2008-06-03,6.85,ISS
+STS-124 EVA-1,AS-00486,"Garan, Ronald John, Jr.",United States,2008-06-03,6.85,ISS
+STS-124 EVA-2,AS-00450,"Fossum, Michael Edward",United States,2008-06-05,7.25,ISS
+STS-124 EVA-2,AS-00486,"Garan, Ronald John, Jr.",United States,2008-06-05,7.25,ISS
+STS-124 EVA-3,AS-00486,"Garan, Ronald John, Jr.",United States,2008-06-08,6.666666666666667,ISS
+STS-124 EVA-3,AS-00450,"Fossum, Michael Edward",United States,2008-06-08,6.666666666666667,ISS
+ISS VKD-20A,AS-00481,"Volkov, Sergey Aleksandrovich",Russia / USSR,2008-07-10,6.666666666666667,ISS
+ISS VKD-20A,AS-00482,"Kononenko, Oleg Dmitrievich",Russia / USSR,2008-07-10,6.666666666666667,ISS
+ISS VKD-20,AS-00481,"Volkov, Sergey Aleksandrovich",Russia / USSR,2008-07-15,6.25,ISS
+ISS VKD-20,AS-00482,"Kononenko, Oleg Dmitrievich",Russia / USSR,2008-07-15,6.25,ISS
+SZ7 EVA-1,AS-00489,Zhai Zhigang,China,2008-09-27,0.75,Shenzhou 7
+SZ7 EVA-2,AS-00490,Liu Boming,China,2008-09-27,0.75,Shenzhou 7
+STS-126 EVA-1,AS-00454,"Stefanyshyn-Piper, Heidemarie Martha",United States,2008-11-18,6.916666666666667,ISS
+STS-126 EVA-1,AS-00494,"Bowen, Stephen G.",United States,2008-11-18,6.916666666666667,ISS
+STS-126 EVA-2,AS-00454,"Stefanyshyn-Piper, Heidemarie Martha",United States,2008-11-20,6.833333333333333,ISS
+STS-126 EVA-2,AS-00495,"Kimbrough, Robert Shane",United States,2008-11-20,6.833333333333333,ISS
+STS-126 EVA-3,AS-00494,"Bowen, Stephen G.",United States,2008-11-22,6.983333333333333,ISS
+STS-126 EVA-3,AS-00454,"Stefanyshyn-Piper, Heidemarie Martha",United States,2008-11-22,6.983333333333333,ISS
+STS-126 EVA-4,AS-00495,"Kimbrough, Robert Shane",United States,2008-11-24,6.2,ISS
+STS-126 EVA-4,AS-00494,"Bowen, Stephen G.",United States,2008-11-24,6.2,ISS
+ISS VKD-21,AS-00409,"Lonchakov, Yuriy Valentinovich",Russia / USSR,2008-12-23,6.483333333333333,ISS
+ISS VKD-21,AS-00439,"Fincke, Edward *Michael",United States,2008-12-23,6.483333333333333,ISS
+ISS VKD-21A,AS-00409,"Lonchakov, Yuriy Valentinovich",Russia / USSR,2009-03-10,5.35,ISS
+ISS VKD-21A,AS-00439,"Fincke, Edward *Michael",United States,2009-03-10,5.35,ISS
+STS-119 EVA-1,AS-00464,"Swanson, Steven Ray",United States,2009-03-19,6.166666666666667,ISS
+STS-119 EVA-1,AS-00498,"Arnold, Richard R., II",United States,2009-03-19,6.166666666666667,ISS
+STS-119 EVA-2,AS-00464,"Swanson, Steven Ray",United States,2009-03-21,6.566666666666666,ISS
+STS-119 EVA-2,AS-00497,"Acaba, Joseph M.",United States,2009-03-21,6.566666666666666,ISS
+STS-119 EVA-3,AS-00498,"Arnold, Richard R., II",United States,2009-03-23,6.483333333333333,ISS
+STS-119 EVA-3,AS-00497,"Acaba, Joseph M.",United States,2009-03-23,6.483333333333333,ISS
+STS-125 EVA-1,AS-00330,"Grunsfeld, John Mace",United States,2009-05-14,7.4,Atlantis
+STS-125 EVA-1,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2009-05-14,7.4,Atlantis
+STS-125 EVA-2,AS-00418,"Massimino, Michael James",United States,2009-05-15,7.966666666666667,Atlantis
+STS-125 EVA-2,AS-00501,"Good, Michael T.",United States,2009-05-15,7.966666666666667,Atlantis
+STS-125 EVA-3,AS-00330,"Grunsfeld, John Mace",United States,2009-05-16,6.666666666666667,Atlantis
+STS-125 EVA-3,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2009-05-16,6.666666666666667,Atlantis
+STS-125 EVA-4,AS-00501,"Good, Michael T.",United States,2009-05-17,8.083333333333334,Atlantis
+STS-125 EVA-4,AS-00418,"Massimino, Michael James",United States,2009-05-17,8.083333333333334,Atlantis
+STS-125 EVA-5,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2009-05-18,7.083333333333333,Atlantis
+STS-125 EVA-5,AS-00330,"Grunsfeld, John Mace",United States,2009-05-18,7.083333333333333,Atlantis
+ISS VKD-22,AS-00499,"Barratt, Michael Reed",United States,2009-06-05,5.383333333333334,ISS
+ISS VKD-22,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2009-06-05,5.383333333333334,ISS
+ISS VKD-23,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2009-06-10,0.36666666666666664,ISS
+ISS VKD-23,AS-00499,"Barratt, Michael Reed",United States,2009-06-10,0.36666666666666664,ISS
+STS-127 EVA-1,AS-00508,"Kopra, Timothy Lennart",United States,2009-07-18,5.616666666666667,ISS
+STS-127 EVA-1,AS-00310,"Wolf, David Alexander",United States,2009-07-18,5.616666666666667,ISS
+STS-127 EVA-2,AS-00507,"Marshburn, Thomas H.",United States,2009-07-20,7.2,ISS
+STS-127 EVA-2,AS-00310,"Wolf, David Alexander",United States,2009-07-20,7.2,ISS
+STS-127 EVA-3,AS-00506,"Cassidy, Christopher J.",United States,2009-07-22,6.05,ISS
+STS-127 EVA-3,AS-00310,"Wolf, David Alexander",United States,2009-07-22,6.05,ISS
+STS-127 EVA-4,AS-00507,"Marshburn, Thomas H.",United States,2009-07-24,7.366666666666666,ISS
+STS-127 EVA-4,AS-00506,"Cassidy, Christopher J.",United States,2009-07-24,7.366666666666666,ISS
+STS-127 EVA-5,AS-00506,"Cassidy, Christopher J.",United States,2009-07-27,4.95,ISS
+STS-127 EVA-5,AS-00507,"Marshburn, Thomas H.",United States,2009-07-27,4.95,ISS
+STS-128 EVA-1,AS-00465,"Olivas, John Daniel",United States,2009-09-01,6.666666666666667,ISS
+STS-128 EVA-1,AS-00511,"Stott, Nicole Passonno",United States,2009-09-01,6.666666666666667,ISS
+STS-128 EVA-2,AS-00465,"Olivas, John Daniel",United States,2009-09-03,6.783333333333333,ISS
+STS-128 EVA-2,AS-00458,"Fuglesang, Arne *Christer",Sweden,2009-09-03,6.783333333333333,ISS
+STS-128 EVA-3,AS-00465,"Olivas, John Daniel",United States,2009-09-05,7.083333333333333,ISS
+STS-128 EVA-3,AS-00458,"Fuglesang, Arne *Christer",Sweden,2009-09-05,7.083333333333333,ISS
+STS-129 EVA-1,AS-00479,"Foreman, Michael James",United States,2009-11-19,6.65,ISS
+STS-129 EVA-1,AS-00515,"Satcher, Robert L., Jr.",United States,2009-11-19,6.65,ISS
+STS-129 EVA-2,AS-00479,"Foreman, Michael James",United States,2009-11-21,6.233333333333333,ISS
+STS-129 EVA-2,AS-00516,"Bresnik, Randolph J.",United States,2009-11-21,6.233333333333333,ISS
+STS-129 EVA-3,AS-00515,"Satcher, Robert L., Jr.",United States,2009-11-23,5.75,ISS
+STS-129 EVA-3,AS-00516,"Bresnik, Randolph J.",United States,2009-11-23,5.75,ISS
+ISS VKD-24,AS-00512,"Suraev, Maksim Viktorovich",Russia / USSR,2010-01-14,5.85,ISS
+ISS VKD-24,AS-00461,"Kotov, Oleg Val'erevich",Russia / USSR,2010-01-14,5.85,ISS
+STS-130 EVA-1,AS-00478,"Behnken, Robert Louis",United States,2010-02-12,6.583333333333333,ISS
+STS-130 EVA-1,AS-00457,"Patrick, Nicholas James MacDonald",United States,2010-02-12,6.583333333333333,ISS
+STS-130 EVA-2,AS-00478,"Behnken, Robert Louis",United States,2010-02-14,5.933333333333334,ISS
+STS-130 EVA-2,AS-00457,"Patrick, Nicholas James MacDonald",United States,2010-02-14,5.933333333333334,ISS
+STS-130 EVA-3,AS-00457,"Patrick, Nicholas James MacDonald",United States,2010-02-17,5.816666666666666,ISS
+STS-130 EVA-3,AS-00478,"Behnken, Robert Louis",United States,2010-02-17,5.816666666666666,ISS
+STS-131 EVA-1,AS-00401,"Mastracchio, Richard Alan",United States,2010-04-09,6.516666666666667,ISS
+STS-131 EVA-1,AS-00466,"Anderson, Clayton Conrad",United States,2010-04-09,6.516666666666667,ISS
+STS-131 EVA-2,AS-00401,"Mastracchio, Richard Alan",United States,2010-04-11,7.516666666666667,ISS
+STS-131 EVA-2,AS-00466,"Anderson, Clayton Conrad",United States,2010-04-11,7.516666666666667,ISS
+STS-131 EVA-3,AS-00401,"Mastracchio, Richard Alan",United States,2010-04-13,6.55,ISS
+STS-131 EVA-3,AS-00466,"Anderson, Clayton Conrad",United States,2010-04-13,6.55,ISS
+STS-132 EVA-1,AS-00480,"Reisman, Garrett Erin",United States,2010-05-17,7.466666666666667,ISS
+STS-132 EVA-1,AS-00494,"Bowen, Stephen G.",United States,2010-05-17,7.466666666666667,ISS
+STS-132 EVA-2,AS-00494,"Bowen, Stephen G.",United States,2010-05-19,7.183333333333334,ISS
+STS-132 EVA-2,AS-00501,"Good, Michael T.",United States,2010-05-19,7.183333333333334,ISS
+STS-132 EVA-3,AS-00501,"Good, Michael T.",United States,2010-05-21,6.816666666666666,ISS
+STS-132 EVA-3,AS-00480,"Reisman, Garrett Erin",United States,2010-05-21,6.816666666666666,ISS
+ISS VKD-25,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2010-07-27,6.966666666666667,ISS
+ISS VKD-25,AS-00520,"Kornienko, Mikhail Borisovich",Russia / USSR,2010-07-27,6.966666666666667,ISS
+ISS US EVA-15,AS-00472,"Wheelock, Douglas Harry",United States,2010-08-07,8.133333333333333,ISS
+ISS US EVA-15,AS-00467,"Caldwell Dyson, Tracy Ellen",United States,2010-08-07,8.133333333333333,ISS
+ISS US EVA-16,AS-00472,"Wheelock, Douglas Harry",United States,2010-08-11,7.55,ISS
+ISS US EVA-16,AS-00467,"Caldwell Dyson, Tracy Ellen",United States,2010-08-11,7.55,ISS
+ISS US EVA-17,AS-00472,"Wheelock, Douglas Harry",United States,2010-08-16,7.383333333333334,ISS
+ISS US EVA-17,AS-00467,"Caldwell Dyson, Tracy Ellen",United States,2010-08-16,7.383333333333334,ISS
+ISS VKD-26,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2010-11-15,7.0,ISS
+ISS VKD-26,AS-00525,"Skripochka, Oleg Ivanovich",Russia / USSR,2010-11-15,7.0,ISS
+ISS VKD-27,AS-00526,"Kondrat'ev, Dmitriy Yur'evich",Russia / USSR,2011-01-21,6.1,ISS
+ISS VKD-27,AS-00525,"Skripochka, Oleg Ivanovich",Russia / USSR,2011-01-21,6.1,ISS
+ISS VKD-28,AS-00525,"Skripochka, Oleg Ivanovich",Russia / USSR,2011-02-16,5.216666666666667,ISS
+ISS VKD-28,AS-00526,"Kondrat'ev, Dmitriy Yur'evich",Russia / USSR,2011-02-16,5.216666666666667,ISS
+STS-133 EVA-1,AS-00494,"Bowen, Stephen G.",United States,2011-02-28,6.65,ISS
+STS-133 EVA-1,AS-00469,"Drew, B. *Alvin, Jr",United States,2011-02-28,6.65,ISS
+STS-133 EVA-2,AS-00494,"Bowen, Stephen G.",United States,2011-03-02,6.333333333333333,ISS
+STS-133 EVA-2,AS-00469,"Drew, B. *Alvin, Jr",United States,2011-03-02,6.333333333333333,ISS
+STS-134 EVA-1,AS-00488,"Chamitoff, Gregory Errol",United States,2011-05-20,6.416666666666667,ISS
+STS-134 EVA-1,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2011-05-20,6.416666666666667,ISS
+STS-134 EVA-2,AS-00439,"Fincke, Edward *Michael",United States,2011-05-22,8.216666666666667,ISS
+STS-134 EVA-2,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2011-05-22,8.216666666666667,ISS
+STS-134 EVA-3,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2011-05-25,6.983333333333333,ISS
+STS-134 EVA-3,AS-00439,"Fincke, Edward *Michael",United States,2011-05-25,6.983333333333333,ISS
+STS-134 EVA-4,AS-00439,"Fincke, Edward *Michael",United States,2011-05-27,7.516666666666667,ISS
+STS-134 EVA-4,AS-00488,"Chamitoff, Gregory Errol",United States,2011-05-27,7.516666666666667,ISS
+STS-135 EVA-1,AS-00450,"Fossum, Michael Edward",United States,2011-07-12,6.55,ISS
+STS-135 EVA-1,AS-00486,"Garan, Ronald John, Jr.",United States,2011-07-12,6.55,ISS
+ISS VKD-29,AS-00527,"Samokutyaev, Aleksandr Mikhaiovich",Russia / USSR,2011-08-03,6.633333333333333,ISS
+ISS VKD-29,AS-00481,"Volkov, Sergey Aleksandrovich",Russia / USSR,2011-08-03,6.633333333333333,ISS
+ISS VKD-30,AS-00530,"Shkaplerov, Anton Nikolaevich",Russia / USSR,2012-02-16,6.683333333333334,ISS
+ISS VKD-30,AS-00482,"Kononenko, Oleg Dmitrievich",Russia / USSR,2012-02-16,6.683333333333334,ISS
+ISS VKD-31,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2012-08-20,6.25,ISS
+ISS VKD-31,AS-00315,"Malenchenko, Yuriy Ivanovich",Russia / USSR,2012-08-20,6.25,ISS
+ISS US EVA-18,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2012-08-30,8.45,ISS
+ISS US EVA-18,AS-00487,Hoshide Akihiko,Japan,2012-08-30,8.45,ISS
+ISS US EVA-19,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2012-09-05,6.533333333333333,ISS
+ISS US EVA-19,AS-00487,Hoshide Akihiko,Japan,2012-09-05,6.533333333333333,ISS
+ISS US EVA-20,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2012-11-01,6.716666666666667,ISS
+ISS US EVA-20,AS-00487,Hoshide Akihiko,Japan,2012-11-01,6.716666666666667,ISS
+ISS VKD-32,AS-00367,"Vinogradov, Pavel Vladimirovich",Russia / USSR,2013-04-19,6.733333333333333,ISS
+ISS VKD-32,AS-00504,"Romanenko, Roman Yurievich",Russia / USSR,2013-04-19,6.733333333333333,ISS
+ISS US EVA-21,AS-00506,"Cassidy, Christopher J.",United States,2013-05-11,5.533333333333333,ISS
+ISS US EVA-21,AS-00507,"Marshburn, Thomas H.",United States,2013-05-11,5.533333333333333,ISS
+ISS VKD-33,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2013-06-24,6.9,ISS
+ISS VKD-33,AS-00537,"Misurkin, Aleksandr Aleksandrovich",Russia / USSR,2013-06-24,6.9,ISS
+ISS US EVA-22,AS-00506,"Cassidy, Christopher J.",United States,2013-07-09,6.133333333333334,ISS
+ISS US EVA-22,AS-00538,"Parmitano, Luca Salvo",Italy,2013-07-09,6.133333333333334,ISS
+ISS US EVA-23,AS-00506,"Cassidy, Christopher J.",United States,2013-07-16,1.5666666666666667,ISS
+ISS US EVA-23,AS-00538,"Parmitano, Luca Salvo",Italy,2013-07-16,1.5666666666666667,ISS
+ISS VKD-34,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2013-08-16,7.933333333333334,ISS
+ISS VKD-34,AS-00537,"Misurkin, Aleksandr Aleksandrovich",Russia / USSR,2013-08-16,7.933333333333334,ISS
+ISS VKD-35,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2013-08-22,6.4,ISS
+ISS VKD-35,AS-00537,"Misurkin, Aleksandr Aleksandrovich",Russia / USSR,2013-08-22,6.4,ISS
+ISS VKD-36,AS-00461,"Kotov, Oleg Val'erevich",Russia / USSR,2013-11-09,6.15,ISS
+ISS VKD-36,AS-00541,"Ryazanskiy, Sergey Nikolaevich",Russia / USSR,2013-11-09,6.15,ISS
+ISS US EVA-24,AS-00401,"Mastracchio, Richard Alan",United States,2013-12-21,5.516666666666667,ISS
+ISS US EVA-24,AS-00542,"Hopkins, Michael Scott",United States,2013-12-21,5.516666666666667,ISS
+ISS US EVA-25,AS-00542,"Hopkins, Michael Scott",United States,2013-12-24,7.566666666666666,ISS
+ISS US EVA-25,AS-00401,"Mastracchio, Richard Alan",United States,2013-12-24,7.566666666666666,ISS
+ISS VKD-37,AS-00461,"Kotov, Oleg Val'erevich",Russia / USSR,2013-12-27,8.316666666666666,ISS
+ISS VKD-37,AS-00541,"Ryazanskiy, Sergey Nikolaevich",Russia / USSR,2013-12-27,8.316666666666666,ISS
+ISS VKD-37a,AS-00461,"Kotov, Oleg Val'erevich",Russia / USSR,2014-01-27,6.266666666666667,ISS
+ISS VKD-37a,AS-00541,"Ryazanskiy, Sergey Nikolaevich",Russia / USSR,2014-01-27,6.266666666666667,ISS
+ISS US EVA-26,AS-00464,"Swanson, Steven Ray",United States,2014-04-23,1.6833333333333333,ISS
+ISS US EVA-26,AS-00401,"Mastracchio, Richard Alan",United States,2014-04-23,1.6833333333333333,ISS
+ISS VKD-38,AS-00519,"Skvortsov, Aleksandr Aleksandrovich ml.",Russia / USSR,2014-06-19,7.916666666666667,ISS
+ISS VKD-38,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2014-06-19,7.916666666666667,ISS
+ISS VKD-39,AS-00519,"Skvortsov, Aleksandr Aleksandrovich ml.",Russia / USSR,2014-08-18,5.6,ISS
+ISS VKD-39,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2014-08-18,5.6,ISS
+ISS US EVA-27,AS-00544,"Wiseman, Gregory *Reid",United States,2014-10-07,6.283333333333333,ISS
+ISS US EVA-27,AS-00545,"Gerst, Alexander",Germany,2014-10-07,6.283333333333333,ISS
+ISS US EVA-28,AS-00544,"Wiseman, Gregory *Reid",United States,2014-10-15,6.633333333333333,ISS
+ISS US EVA-28,AS-00514,"Wilmore, Barry E. 'Butch'",United States,2014-10-15,6.633333333333333,ISS
+ISS VKD-40,AS-00527,"Samokutyaev, Aleksandr Mikhaiovich",Russia / USSR,2014-10-22,3.7666666666666666,ISS
+ISS VKD-40,AS-00512,"Suraev, Maksim Viktorovich",Russia / USSR,2014-10-22,3.7666666666666666,ISS
+ISS US EVA-29,AS-00514,"Wilmore, Barry E. 'Butch'",United States,2015-02-21,6.766666666666667,ISS
+ISS US EVA-29,AS-00518,"Virts, Terry W., Jr.",United States,2015-02-21,6.766666666666667,ISS
+ISS US EVA-30,AS-00514,"Wilmore, Barry E. 'Butch'",United States,2015-02-25,6.866666666666667,ISS
+ISS US EVA-30,AS-00518,"Virts, Terry W., Jr.",United States,2015-02-25,6.866666666666667,ISS
+ISS US EVA-31,AS-00518,"Virts, Terry W., Jr.",United States,2015-03-01,5.75,ISS
+ISS US EVA-31,AS-00514,"Wilmore, Barry E. 'Butch'",United States,2015-03-01,5.75,ISS
+ISS VKD-41,AS-00388,"Padalka, Gennadiy Ivanovich",Russia / USSR,2015-08-10,5.783333333333333,ISS
+ISS VKD-41,AS-00520,"Kornienko, Mikhail Borisovich",Russia / USSR,2015-08-10,5.783333333333333,ISS
+ISS US EVA-32,AS-00397,"Kelly, Scott Joseph",United States,2015-10-28,7.316666666666666,ISS
+ISS US EVA-32,AS-00549,"Lindgren, Kjell Norwood",United States,2015-10-28,7.316666666666666,ISS
+ISS US EVA-33,AS-00549,"Lindgren, Kjell Norwood",United States,2015-11-06,7.833333333333333,ISS
+ISS US EVA-33,AS-00397,"Kelly, Scott Joseph",United States,2015-11-06,7.833333333333333,ISS
+ISS US EVA-34,AS-00397,"Kelly, Scott Joseph",United States,2015-12-21,3.3666666666666667,ISS
+ISS US EVA-34,AS-00508,"Kopra, Timothy Lennart",United States,2015-12-21,3.3666666666666667,ISS
+ISS US EVA-35,AS-00508,"Kopra, Timothy Lennart",United States,2016-01-15,4.783333333333333,ISS
+ISS US EVA-35,AS-00552,"Peake, Timothy Nigel, Maj. Br.Army",United Kingdom,2016-01-15,4.783333333333333,ISS
+ISS VKD-42,AS-00315,"Malenchenko, Yuriy Ivanovich",Russia / USSR,2016-02-03,4.866666666666667,ISS
+ISS VKD-42,AS-00481,"Volkov, Sergey Aleksandrovich",Russia / USSR,2016-02-03,4.866666666666667,ISS
+ISS US EVA-36,AS-00400,"Williams, Jeffrey Nels",United States,2016-08-19,6.066666666666666,ISS
+ISS US EVA-36,AS-00555,"Rubins, Kathleen Hallisey (Kate)",United States,2016-08-19,6.066666666666666,ISS
+ISS US EVA-37,AS-00400,"Williams, Jeffrey Nels",United States,2016-09-01,6.916666666666667,ISS
+ISS US EVA-37,AS-00555,"Rubins, Kathleen Hallisey (Kate)",United States,2016-09-01,6.916666666666667,ISS
+ISS US EVA-38,AS-00495,"Kimbrough, Robert Shane",United States,2017-01-06,6.583333333333333,ISS
+ISS US EVA-38,AS-00426,"Whitson, Peggy Annette",United States,2017-01-06,6.583333333333333,ISS
+ISS US EVA-39,AS-00495,"Kimbrough, Robert Shane",United States,2017-01-13,6.0,ISS
+ISS US EVA-39,AS-00558,"Pesquet, Thomas Gautier",France,2017-01-13,6.0,ISS
+ISS US EVA-40,AS-00495,"Kimbrough, Robert Shane",United States,2017-03-24,6.666666666666667,ISS
+ISS US EVA-40,AS-00558,"Pesquet, Thomas Gautier",France,2017-03-24,6.666666666666667,ISS
+ISS US EVA-41,AS-00495,"Kimbrough, Robert Shane",United States,2017-03-30,7.183333333333334,ISS
+ISS US EVA-41,AS-00426,"Whitson, Peggy Annette",United States,2017-03-30,7.183333333333334,ISS
+ISS US EVA-42,AS-00426,"Whitson, Peggy Annette",United States,2017-05-12,4.3,ISS
+ISS US EVA-42,AS-00559,"Fischer, Jack David",United States,2017-05-12,4.3,ISS
+ISS US EVA-43,AS-00426,"Whitson, Peggy Annette",United States,2017-05-23,2.8,ISS
+ISS US EVA-43,AS-00559,"Fischer, Jack David",United States,2017-05-23,2.8,ISS
+ISS VKD-43,AS-00430,"Yurchikhin, Fyodor Nikolaevich",Russia / USSR,2017-08-17,7.966666666666667,ISS
+ISS VKD-43,AS-00541,"Ryazanskiy, Sergey Nikolaevich",Russia / USSR,2017-08-17,7.966666666666667,ISS
+ISS US EVA-44,AS-00516,"Bresnik, Randolph J.",United States,2017-10-05,6.983333333333333,ISS
+ISS US EVA-44,AS-00560,"Vande Hei, Mark Thomas",United States,2017-10-05,6.983333333333333,ISS
+ISS US EVA-45,AS-00516,"Bresnik, Randolph J.",United States,2017-10-10,6.533333333333333,ISS
+ISS US EVA-45,AS-00560,"Vande Hei, Mark Thomas",United States,2017-10-10,6.533333333333333,ISS
+ISS US EVA-46,AS-00516,"Bresnik, Randolph J.",United States,2017-10-20,6.866666666666667,ISS
+ISS US EVA-46,AS-00497,"Acaba, Joseph M.",United States,2017-10-20,6.866666666666667,ISS
+ISS US EVA-47,AS-00560,"Vande Hei, Mark Thomas",United States,2018-01-23,7.466666666666667,ISS
+ISS US EVA-47,AS-00561,"Tingle, Scott David",United States,2018-01-23,7.466666666666667,ISS
+ISS VKD-44,AS-00537,"Misurkin, Aleksandr Aleksandrovich",Russia / USSR,2018-02-02,8.7,ISS
+ISS VKD-44,AS-00530,"Shkaplerov, Anton Nikolaevich",Russia / USSR,2018-02-02,8.7,ISS
+ISS US EVA-48,AS-00560,"Vande Hei, Mark Thomas",United States,2018-02-16,6.016666666666667,ISS
+ISS US EVA-48,AS-00562,Kanai Norishige,Japan,2018-02-16,6.016666666666667,ISS
+ISS US EVA-49,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2018-03-29,6.283333333333333,ISS
+ISS US EVA-49,AS-00498,"Arnold, Richard R., II",United States,2018-03-29,6.283333333333333,ISS
+ISS US EVA-50,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2018-05-16,6.6,ISS
+ISS US EVA-50,AS-00498,"Arnold, Richard R., II",United States,2018-05-16,6.6,ISS
+ISS US EVA-51,AS-00498,"Arnold, Richard R., II",United States,2018-06-14,6.883333333333333,ISS
+ISS US EVA-51,AS-00503,"Feustel, Andrew Jay 'Drew'",United States,2018-06-14,6.883333333333333,ISS
+ISS VKD-45,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2018-08-15,8.266666666666667,ISS
+ISS VKD-45,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2018-08-15,8.266666666666667,ISS
+ISS VKD-45a,AS-00482,"Kononenko, Oleg Dmitrievich",Russia / USSR,2018-12-11,8.15,ISS
+ISS VKD-45a,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2018-12-11,8.15,ISS
+ISS US EVA-52,AS-00567,"McClain, Anne Charlotte",United States,2019-03-22,6.75,ISS
+ISS US EVA-52,AS-00565,"Hague, Tyler Nicklaus 'Nick'",United States,2019-03-22,6.75,ISS
+ISS US EVA-53,AS-00565,"Hague, Tyler Nicklaus 'Nick'",United States,2019-03-29,6.85,ISS
+ISS US EVA-53,AS-00572,"Koch (Hammock), Christina M.",United States,2019-03-29,6.85,ISS
+ISS US EVA-54,AS-00567,"McClain, Anne Charlotte",United States,2019-04-08,6.583333333333333,ISS
+ISS US EVA-54,AS-00566,"Saint-Jacques, David",Canada,2019-04-08,6.583333333333333,ISS
+ISS VKD-46,AS-00482,"Kononenko, Oleg Dmitrievich",Russia / USSR,2019-05-29,6.233333333333333,ISS
+ISS VKD-46,AS-00553,"Ovchinin, Aleksey Nikolaevich",Russia / USSR,2019-05-29,6.233333333333333,ISS
+ISS US EVA-55,AS-00565,"Hague, Tyler Nicklaus 'Nick'",United States,2019-08-21,6.666666666666667,ISS
+ISS US EVA-55,AS-00573,"Morgan, Andrew Richard",United States,2019-08-21,6.666666666666667,ISS
+ISS US EVA-56,AS-00572,"Koch (Hammock), Christina M.",United States,2019-10-06,7.133333333333334,ISS
+ISS US EVA-56,AS-00573,"Morgan, Andrew Richard",United States,2019-10-06,7.133333333333334,ISS
+ISS US EVA-57,AS-00573,"Morgan, Andrew Richard",United States,2019-10-11,6.816666666666666,ISS
+ISS US EVA-57,AS-00572,"Koch (Hammock), Christina M.",United States,2019-10-11,6.816666666666666,ISS
+ISS US EVA-58,AS-00572,"Koch (Hammock), Christina M.",United States,2019-10-18,7.366666666666666,ISS
+ISS US EVA-58,AS-00574,"Meir, Jessica Ulrika",United States,2019-10-18,7.366666666666666,ISS
+ISS US EVA-59,AS-00538,"Parmitano, Luca Salvo",Italy,2019-11-15,6.733333333333333,ISS
+ISS US EVA-59,AS-00573,"Morgan, Andrew Richard",United States,2019-11-15,6.733333333333333,ISS
+ISS US EVA-60,AS-00538,"Parmitano, Luca Salvo",Italy,2019-11-22,6.583333333333333,ISS
+ISS US EVA-60,AS-00573,"Morgan, Andrew Richard",United States,2019-11-22,6.583333333333333,ISS
+ISS US EVA-61,AS-00538,"Parmitano, Luca Salvo",Italy,2019-12-02,6.083333333333333,ISS
+ISS US EVA-61,AS-00573,"Morgan, Andrew Richard",United States,2019-12-02,6.083333333333333,ISS
+ISS US EVA-62,AS-00574,"Meir, Jessica Ulrika",United States,2020-01-15,7.55,ISS
+ISS US EVA-62,AS-00572,"Koch (Hammock), Christina M.",United States,2020-01-15,7.55,ISS
+ISS US EVA-63,AS-00574,"Meir, Jessica Ulrika",United States,2020-01-20,7.1,ISS
+ISS US EVA-63,AS-00572,"Koch (Hammock), Christina M.",United States,2020-01-20,7.1,ISS
+ISS US EVA-64,AS-00573,"Morgan, Andrew Richard",United States,2020-01-25,6.35,ISS
+ISS US EVA-64,AS-00538,"Parmitano, Luca Salvo",Italy,2020-01-25,6.35,ISS
+ISS US EVA-65,AS-00506,"Cassidy, Christopher J.",United States,2020-06-26,6.183333333333334,ISS
+ISS US EVA-65,AS-00478,"Behnken, Robert Louis",United States,2020-06-26,6.183333333333334,ISS
+ISS US EVA-66,AS-00506,"Cassidy, Christopher J.",United States,2020-07-01,6.1,ISS
+ISS US EVA-66,AS-00478,"Behnken, Robert Louis",United States,2020-07-01,6.1,ISS
+ISS US EVA-67,AS-00478,"Behnken, Robert Louis",United States,2020-07-16,6.05,ISS
+ISS US EVA-67,AS-00506,"Cassidy, Christopher J.",United States,2020-07-16,6.05,ISS
+ISS US EVA-68,AS-00478,"Behnken, Robert Louis",United States,2020-07-21,5.533333333333333,ISS
+ISS US EVA-68,AS-00506,"Cassidy, Christopher J.",United States,2020-07-21,5.533333333333333,ISS
+ISS VKD-47a,AS-00557,"Ryzhikov, Sergey Nikolaevich",Russia / USSR,2020-11-18,0.4666666666666667,ISS
+ISS VKD-47a,AS-00577,"Kud'-Sverchkov, Sergei Vladimirovich",Russia / USSR,2020-11-18,0.4666666666666667,ISS
+ISS VKD-47,AS-00557,"Ryzhikov, Sergey Nikolaevich",Russia / USSR,2020-11-18,6.333333333333333,ISS
+ISS VKD-47,AS-00577,"Kud'-Sverchkov, Sergei Vladimirovich",Russia / USSR,2020-11-18,6.333333333333333,ISS
+ISS US EVA-69,AS-00542,"Hopkins, Michael Scott",United States,2021-01-27,7.1,ISS
+ISS US EVA-69,AS-00578,"Glover, Victor Jerome",United States,2021-01-27,7.1,ISS
+ISS US EVA-70,AS-00542,"Hopkins, Michael Scott",United States,2021-02-01,5.4,ISS
+ISS US EVA-70,AS-00578,"Glover, Victor Jerome",United States,2021-02-01,5.4,ISS
+ISS US EVA-71,AS-00555,"Rubins, Kathleen Hallisey (Kate)",United States,2021-02-28,7.266666666666667,ISS
+ISS US EVA-71,AS-00578,"Glover, Victor Jerome",United States,2021-02-28,7.266666666666667,ISS
+ISS US EVA-72,AS-00555,"Rubins, Kathleen Hallisey (Kate)",United States,2021-03-05,7.05,ISS
+ISS US EVA-72,AS-00444,Noguchi Soichi,Japan,2021-03-05,7.05,ISS
+ISS US EVA-73,AS-00578,"Glover, Victor Jerome",United States,2021-03-13,6.883333333333333,ISS
+ISS US EVA-73,AS-00542,"Hopkins, Michael Scott",United States,2021-03-13,6.883333333333333,ISS
+ISS VKD-48,AS-00535,"Novitskiy, Oleg Viktorovich",Belarus,2021-06-02,7.85,ISS
+ISS VKD-48,AS-00579,"Dubrov, Petr Valer'evich",Russia / USSR,2021-06-02,7.85,ISS
+ISS US EVA-74,AS-00558,"Pesquet, Thomas Gautier",France,2021-06-16,7.366666666666666,ISS
+ISS US EVA-74,AS-00495,"Kimbrough, Robert Shane",United States,2021-06-16,7.366666666666666,ISS
+ISS US EVA-75,AS-00558,"Pesquet, Thomas Gautier",France,2021-06-20,6.566666666666666,ISS
+ISS US EVA-75,AS-00495,"Kimbrough, Robert Shane",United States,2021-06-20,6.566666666666666,ISS
+ISS US EVA-76,AS-00558,"Pesquet, Thomas Gautier",France,2021-06-25,6.866666666666667,ISS
+ISS US EVA-76,AS-00495,"Kimbrough, Robert Shane",United States,2021-06-25,6.866666666666667,ISS
+ZR1 EVA-1,AS-00490,Liu Boming,China,2021-07-04,6.766666666666667,Tiangong
+ZR1 EVA-1,AS-00580,Tang Hongbo,China,2021-07-04,6.766666666666667,Tiangong
+ZR1 EVA-2,AS-00448,Nie Haisheng,China,2021-08-20,5.916666666666667,Tiangong
+ZR1 EVA-2,AS-00490,Liu Boming,China,2021-08-20,5.916666666666667,Tiangong
+ISS VKD-49,AS-00535,"Novitskiy, Oleg Viktorovich",Belarus,2021-09-03,8.466666666666667,ISS
+ISS VKD-49,AS-00579,"Dubrov, Petr Valer'evich",Russia / USSR,2021-09-03,8.466666666666667,ISS
+ISS VKD-50,AS-00535,"Novitskiy, Oleg Viktorovich",Belarus,2021-09-09,7.816666666666666,ISS
+ISS VKD-50,AS-00579,"Dubrov, Petr Valer'evich",Russia / USSR,2021-09-09,7.816666666666666,ISS
+ISS US EVA-77,AS-00487,Hoshide Akihiko,Japan,2021-09-12,7.333333333333333,ISS
+ISS US EVA-77,AS-00558,"Pesquet, Thomas Gautier",France,2021-09-12,7.333333333333333,ISS
+ZR2 EVA-1,AS-00489,Zhai Zhigang,China,2021-11-07,6.416666666666667,Tiangong
+ZR2 EVA-1,AS-00540,Wang Yaping,China,2021-11-07,6.416666666666667,Tiangong
+ISS US EVA-78,AS-00507,"Marshburn, Thomas H.",United States,2021-12-02,6.65,ISS
+ISS US EVA-78,AS-00601,"Barron (Sax), Kayla Jane",United States,2021-12-02,6.65,ISS
+ZR2 EVA-2,AS-00598,Ye Guangfu,China,2021-12-26,6.183333333333334,Tiangong
+ZR2 EVA-2,AS-00489,Zhai Zhigang,China,2021-12-26,6.183333333333334,Tiangong
+ISS VKD-51,AS-00579,"Dubrov, Petr Valer'evich",Russia / USSR,2022-01-19,7.683333333333334,ISS
+ISS VKD-51,AS-00530,"Shkaplerov, Anton Nikolaevich",Russia / USSR,2022-01-19,7.683333333333334,ISS
+ISS US EVA-79,AS-00601,"Barron (Sax), Kayla Jane",United States,2022-03-15,7.0,ISS
+ISS US EVA-79,AS-00599,"Chari, Raja Jon Vurputoor",United States,2022-03-15,7.0,ISS
+ISS US EVA-80,AS-00599,"Chari, Raja Jon Vurputoor",United States,2022-03-23,7.033333333333333,ISS
+ISS US EVA-80,AS-00600,"Maurer, Matthias",Germany,2022-03-23,7.033333333333333,ISS
+ISS VKD-52,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2022-04-18,7.2,ISS
+ISS VKD-52,AS-00610,"Matveev, Denis Vladimirovich",Russia / USSR,2022-04-18,7.2,ISS
+ISS VKD-53,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2022-04-28,8.183333333333334,ISS
+ISS VKD-53,AS-00610,"Matveev, Denis Vladimirovich",Russia / USSR,2022-04-28,8.183333333333334,ISS
+ISS VKD-EKA,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2022-07-21,7.683333333333334,ISS
+ISS VKD-EKA,AS-00547,"Cristoforetti, Samantha",Italy,2022-07-21,7.683333333333334,ISS
+ISS VKD-54,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2022-08-17,4.4,ISS
+ISS VKD-54,AS-00610,"Matveev, Denis Vladimirovich",Russia / USSR,2022-08-17,4.4,ISS
+ZR3 EVA-1,AS-00556,Chen Dong,China,2022-09-01,6.116666666666666,Tiangong
+ZR3 EVA-1,AS-00534,Liu Yang,China,2022-09-01,6.116666666666666,Tiangong
+ISS VKD-54a,AS-00543,"Artem'ev, Oleg Germanovich",Russia / USSR,2022-09-02,8.2,ISS
+ISS VKD-54a,AS-00610,"Matveev, Denis Vladimirovich",Russia / USSR,2022-09-02,8.2,ISS
+ZR3 EVA-2,AS-00556,Chen Dong,China,2022-09-17,4.183333333333334,Tiangong
+ZR3 EVA-2,AS-00628,Cai Xuzhe,China,2022-09-17,4.183333333333334,Tiangong
+ISS US EVA-81,AS-00638,"Cassada, Josh Aaron",United States,2022-11-15,7.333333333333333,ISS
+ISS US EVA-81,AS-00636,"Rubio, Francisco Carlos 'Frank'",United States,2022-11-15,7.333333333333333,ISS
+ZR3 EVA-3,AS-00556,Chen Dong,China,2022-11-17,5.566666666666666,Tiangong
+ZR3 EVA-3,AS-00628,Cai Xuzhe,China,2022-11-17,5.566666666666666,Tiangong
+ISS VKD-55,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2022-11-17,7.083333333333333,ISS
+ISS VKD-55,AS-00635,Petelin Dmitriy Aleksandrovich,Russia / USSR,2022-11-17,7.083333333333333,ISS
+ISS US EVA-82,AS-00638,"Cassada, Josh Aaron",United States,2022-12-03,7.216666666666667,ISS
+ISS US EVA-82,AS-00636,"Rubio, Francisco Carlos 'Frank'",United States,2022-12-03,7.216666666666667,ISS
+ISS VKD-56a,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2022-12-15,0.9333333333333333,ISS
+ISS VKD-56a,AS-00635,Petelin Dmitriy Aleksandrovich,Russia / USSR,2022-12-15,0.9333333333333333,ISS
+ISS US EVA-83,AS-00636,"Rubio, Francisco Carlos 'Frank'",United States,2022-12-22,7.25,ISS
+ISS US EVA-83,AS-00638,"Cassada, Josh Aaron",United States,2022-12-22,7.25,ISS
+ISS US EVA-84,AS-00347,Wakata Koichi,Japan,2023-01-20,7.6,ISS
+ISS US EVA-84,AS-00637,"Mann, Nicole Victoria Aunapu",United States,2023-01-20,7.6,ISS
+ISS US EVA-85,AS-00637,"Mann, Nicole Victoria Aunapu",United States,2023-02-02,6.833333333333333,ISS
+ISS US EVA-85,AS-00347,Wakata Koichi,Japan,2023-02-02,6.833333333333333,ISS
+ZR4 EVA-1,AS-00447,Fei Junlong,China,2023-02-09,7.1,Tiangong
+ZR4 EVA-1,AS-00641,Zhang Lu,China,2023-02-09,7.1,Tiangong
+ZR4 EVA-2,AS-00447,Fei Junlong,China,2023-02-28,7.816666666666666,Tiangong
+ZR4 EVA-2,AS-00641,Zhang Lu,China,2023-02-28,7.816666666666666,Tiangong
+ZR4 EVA-3,AS-00447,Fei Junlong,China,2023-03-30,7.5,Tiangong
+ZR4 EVA-3,AS-00641,Zhang Lu,China,2023-03-30,7.5,Tiangong
+ZR4 EVA-4,AS-00447,Fei Junlong,China,2023-04-15,7.5,Tiangong
+ZR4 EVA-4,AS-00641,Zhang Lu,China,2023-04-15,7.5,Tiangong
+ISS VKD-56b,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2023-04-19,8.55,ISS
+ISS VKD-56b,AS-00635,Petelin Dmitriy Aleksandrovich,Russia / USSR,2023-04-19,8.55,ISS
+ISS US EVA-86,AS-00494,"Bowen, Stephen G.",United States,2023-04-28,7.2,ISS
+ISS US EVA-86,AS-00643,"Al Neyadi, Sultan",United Arab Emirates,2023-04-28,7.2,ISS
+ISS VKD-57,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2023-05-03,7.5,ISS
+ISS VKD-57,AS-00635,Petelin Dmitriy Aleksandrovich,Russia / USSR,2023-05-03,7.5,ISS
+ISS VKD-58,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2023-05-12,5.6,ISS
+ISS VKD-58,AS-00635,Petelin Dmitriy Aleksandrovich,Russia / USSR,2023-05-12,5.6,ISS
+ISS US EVA-87,AS-00494,"Bowen, Stephen G.",United States,2023-06-09,6.133333333333334,ISS
+ISS US EVA-87,AS-00642,"Hoburg, Warren Woodrow 'Woody'",United States,2023-06-09,6.133333333333334,ISS
+ISS US EVA-88,AS-00642,"Hoburg, Warren Woodrow 'Woody'",United States,2023-06-15,5.75,ISS
+ISS US EVA-88,AS-00494,"Bowen, Stephen G.",United States,2023-06-15,5.75,ISS
+ISS VKD-59,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2023-06-22,6.783333333333333,ISS
+ISS VKD-59,AS-00635,Petelin Dmitriy Aleksandrovich,Russia / USSR,2023-06-22,6.783333333333333,ISS
+ZR5 EVA-1,AS-00491,Jing Haipeng,China,2023-07-20,7.9,Tiangong
+ZR5 EVA-1,AS-00651,Zhu Yangzhu,China,2023-07-20,7.9,Tiangong
+ISS VKD-60,AS-00563,"Prokop'ev, Sergey Valer'evich",Russia / USSR,2023-08-09,6.95,ISS
+ISS VKD-60,AS-00635,Petelin Dmitriy Aleksandrovich,Russia / USSR,2023-08-09,6.95,ISS
+ISS VKD-61,AS-00482,"Kononenko, Oleg Dmitrievich",Russia / USSR,2023-10-25,8.1,ISS
+ISS VKD-61,AS-00666,"Chub, Nikolai Aleksandrovich",Russia / USSR,2023-10-25,8.1,ISS
+ISS US EVA-89,AS-00661,"Moghbeli, Jasmin",United States,2023-11-01,6.85,ISS
+ISS US EVA-89,AS-00667,"O'Hara, Loral Ashley",United States,2023-11-01,6.85,ISS
+ZR6 EVA-1,AS-00580,Tang Hongbo,China,2023-12-21,7.416666666666667,Tiangong
+ZR6 EVA-1,AS-00671,Tang Shengjie,China,2023-12-21,7.416666666666667,Tiangong
+ZR6 EVA-2,AS-00580,Tang Hongbo,China,2024-03-01,7.85,Tiangong
+ZR6 EVA-2,AS-00672,Jiang Xinlin,China,2024-03-01,7.85,Tiangong
+ISS VKD-62,AS-00482,"Kononenko, Oleg Dmitrievich",Russia / USSR,2024-04-25,4.916666666666667,ISS
+ISS VKD-62,AS-00666,"Chub, Nikolai Aleksandrovich",Russia / USSR,2024-04-25,4.916666666666667,ISS
+ZR7 EVA-1,AS-00598,Ye Guangfu,China,2024-05-28,8.383333333333333,Tiangong
+ZR7 EVA-1,AS-00686,Li Guangsu,China,2024-05-28,8.383333333333333,Tiangong
+ISS US EVA-90,AS-00467,"Caldwell Dyson, Tracy Ellen",United States,2024-06-24,0.7,ISS
+ISS US EVA-90,AS-00499,"Barratt, Michael Reed",United States,2024-06-24,0.7,ISS
+ZR7 EVA-2,AS-00598,Ye Guangfu,China,2024-07-03,6.516666666666667,Tiangong
+ZR7 EVA-2,AS-00687,Li Cong,China,2024-07-03,6.516666666666667,Tiangong
+POLD EVA-1,AS-00588,"Isaacman, Jared",United States,2024-09-12,0.5333333333333333,Resilience
+POLD EVA-1,AS-00707,"Gillis (Levine), Sarah",United States,2024-09-12,0.5333333333333333,Resilience
+POLD EVA-1,AS-00705,"Poteet, Scott",United States,2024-09-12,0.5333333333333333,Resilience
+POLD EVA-1,AS-00706,"Menon (Wilhelm), Anna",United States,2024-09-12,0.5333333333333333,Resilience
+ZR8 EVA-1,AS-00628,Cai Xuzhe,China,2024-12-17,9.1,Tiangong
+ZR8 EVA-1,AS-00709,Song Lingdong,China,2024-12-17,9.1,Tiangong
+ISS VKD-63,AS-00553,"Ovchinin, Aleksey Nikolaevich",Russia / USSR,2024-12-19,7.666666666666667,ISS
+ISS VKD-63,AS-00576,"Vagner, Ivan Viktorovich",Russia / USSR,2024-12-19,7.666666666666667,ISS
+ISS US EVA-91,AS-00565,"Hague, Tyler Nicklaus 'Nick'",United States,2025-01-16,6.133333333333334,ISS
+ISS US EVA-91,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2025-01-16,6.133333333333334,ISS
+ZR8 EVA-2,AS-00628,Cai Xuzhe,China,2025-01-20,8.283333333333333,Tiangong
+ZR8 EVA-2,AS-00709,Song Lingdong,China,2025-01-20,8.283333333333333,Tiangong
+ISS US EVA-92,AS-00460,"Williams, Sunita Lyn (Pandya Krishna)",United States,2025-01-30,5.516666666666667,ISS
+ISS US EVA-92,AS-00514,"Wilmore, Barry E. 'Butch'",United States,2025-01-30,5.516666666666667,ISS
+ZR8 EVA-3,AS-00628,Cai Xuzhe,China,2025-03-21,7.066666666666666,Tiangong
+ZR8 EVA-3,AS-00709,Song Lingdong,China,2025-03-21,7.066666666666666,Tiangong
+ISS US EVA-93,AS-00567,"McClain, Anne Charlotte",United States,2025-05-01,5.883333333333333,ISS
+ISS US EVA-93,AS-00720,"Ayers (Stilwell), Nicole",United States,2025-05-01,5.883333333333333,ISS
+ZR9 EVA-1,AS-00556,Chen Dong,China,2025-05-22,8.0,Tiangong
+ZR9 EVA-1,AS-00734,Chen Zhongrui,China,2025-05-22,8.0,Tiangong
+ZR9 EVA-2,AS-00556,Chen Dong,China,2025-06-26,6.416666666666667,Tiangong
+ZR9 EVA-2,AS-00734,Chen Zhongrui,China,2025-06-26,6.416666666666667,Tiangong
+ZR9 EVA-3,AS-00556,Chen Dong,China,2025-08-15,6.5,Tiangong
+ZR9 EVA-3,AS-00735,Wang Jie,China,2025-08-15,6.5,Tiangong
+ZR9 EVA-4,AS-00734,Chen Zhongrui,China,2025-09-25,5.816666666666666,Tiangong
+ZR9 EVA-4,AS-00735,Wang Jie,China,2025-09-25,5.816666666666666,Tiangong
+ISS VKD-64,AS-00557,"Ryzhikov, Sergey Nikolaevich",Russia / USSR,2025-10-16,6.516666666666667,ISS
+ISS VKD-64,AS-00726,"Zubritskiy, Aleksey Vital'evich",Russia / USSR,2025-10-16,6.516666666666667,ISS
+ISS VKD-65,AS-00557,"Ryzhikov, Sergey Nikolaevich",Russia / USSR,2025-10-28,7.283333333333333,ISS
+ISS VKD-65,AS-00726,"Zubritskiy, Aleksey Vital'evich",Russia / USSR,2025-10-28,7.283333333333333,ISS
+ZR10 EVA-1,AS-00641,Zhang Lu,China,2025-12-09,8.283333333333333,Tiangong
+ZR10 EVA-1,AS-00763,Wu Fei,China,2025-12-09,8.283333333333333,Tiangong
+ZR10 EVA-2,AS-00641,Zhang Lu,China,2026-03-16,7.083333333333333,Tiangong
+ZR10 EVA-2,AS-00763,Wu Fei,China,2026-03-16,7.083333333333333,Tiangong
+ISS US EVA-94,AS-00574,"Meir, Jessica Ulrika",United States,2026-03-18,7.133333333333334,ISS
+ISS US EVA-94,AS-00766,"Williams, Christopher Leigh",United States,2026-03-18,7.133333333333334,ISS
+ZR10 EVA-3,AS-00641,Zhang Lu,China,2026-04-16,5.483333333333333,Tiangong
+ZR10 EVA-3,AS-00763,Wu Fei,China,2026-04-16,5.483333333333333,Tiangong
+ISS VKD-66,AS-00577,"Kud'-Sverchkov, Sergei Vladimirovich",Russia / USSR,2026-05-27,6.6,ISS
+ISS VKD-66,AS-00765,"Mikaev, Sergey Nikolaevich",Russia / USSR,2026-05-27,6.6,ISS
+ISS US EVA-95,AS-00766,"Williams, Christopher Leigh",United States,2026-06-30,7.466666666666667,ISS
+ISS US EVA-95,AS-00574,"Meir, Jessica Ulrika",United States,2026-06-30,7.466666666666667,ISS
+ISS US EVA-96,AS-00574,"Meir, Jessica Ulrika",United States,2026-08-06,6.583333333333333,ISS
+ISS US EVA-96,AS-00784,"Menon, Anil Madhavan Samoilenko",United States,2026-08-06,6.583333333333333,ISS
+ISS US EVA-97,AS-00784,"Menon, Anil Madhavan Samoilenko",United States,2026-08-18,6.516666666666667,ISS
+ISS US EVA-97,AS-00780,"Adenot, Sophie",France,2026-08-18,6.516666666666667,ISS
+ISS US EVA-98,AS-00784,"Menon, Anil Madhavan Samoilenko",United States,2026-08-25,6.65,ISS
+ISS US EVA-98,AS-00780,"Adenot, Sophie",France,2026-08-25,6.65,ISS
+ZR11 EVA-1,AS-00651,Zhu Yangzhu,China,2026-08-28,5.483333333333333,Tiangong
+ZR11 EVA-1,AS-00782,Zhang Zhiyuan,China,2026-08-28,5.483333333333333,Tiangong
+ISS US EVA-99,AS-00780,"Adenot, Sophie",France,2026-09-01,6.95,ISS
+ISS US EVA-99,AS-00574,"Meir, Jessica Ulrika",United States,2026-09-01,6.95,ISS
+ISS US EVA-100,AS-00784,"Menon, Anil Madhavan Samoilenko",United States,2026-10-29,7.316666666666666,ISS
+ISS US EVA-100,AS-00786,"Kutryk, Joshua Peter",Canada,2026-10-29,7.316666666666666,ISS
+ISS US EVA-101,AS-00786,"Kutryk, Joshua Peter",Canada,2026-11-05,7.083333333333333,ISS
+ISS US EVA-101,AS-00784,"Menon, Anil Madhavan Samoilenko",United States,2026-11-05,7.083333333333333,ISS
